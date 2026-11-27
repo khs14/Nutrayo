@@ -279,6 +279,22 @@ body::before { content: ''; position: fixed; inset: 0 0 auto; height: env(safe-a
 .icon-btn { border: 0; background: none; width: var(--touch); height: var(--touch); border-radius: 8px; font-size: 1.5rem; line-height: 1; color: var(--muted); display: grid; place-items: center; flex: none; }
 .icon-btn:hover { background: var(--paper); color: var(--ink); }
 .icon-btn svg { width: 20px; height: 20px; stroke: currentColor; stroke-width: 2; fill: none; }
+.p-drop { border-top: 1px solid var(--line); }
+.p-drop:last-of-type { border-bottom: 1px solid var(--line); }
+.p-drop summary {
+  cursor: pointer; font-weight: 700; min-height: var(--touch); display: flex; align-items: center; gap: 10px; list-style: none;
+}
+.p-drop summary::-webkit-details-marker { display: none; }
+.p-drop summary::after {
+  content: ''; width: 8px; height: 8px; margin: 0 6px 4px auto; flex: none;
+  border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform 0.15s;
+}
+.p-drop[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.p-drop summary:hover::after { border-color: var(--ink); }
+.p-drop-n { font-weight: 400; font-size: 0.88rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.p-drop-body { padding-bottom: 14px; }
+.p-drop-body > .col-head:first-child { margin-top: 4px; }
+.p-drop .p-foot { margin-top: 12px; }
 .panel .role { font-size: 1.05rem; }
 .panel .short { margin-top: 8px; color: var(--muted); }
 .note { margin-top: 12px; padding: 10px 12px; border-left: 3px solid var(--g, var(--trace)); background: var(--paper); font-size: 0.95rem; }

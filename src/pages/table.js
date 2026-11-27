@@ -18,6 +18,9 @@ const LIST_LIMIT = 12;
 let sel = parseHash();
 let showExcluded = false;
 let showAll = false;
+// Which nutrient-panel dropdowns are open. Kept across re-renders and when
+// switching nutrients, so liking a food or picking another tile doesn't close them.
+const openDrops = { about: false, foods: true };
 
 function parseHash() {
   const m = location.hash.match(/^#([nfc])=([\w-]+)$/);
@@ -116,6 +119,7 @@ function nutrientPanel(n) {
   };
   const none = !H.in.length && !G.in.length;
   const limited = n.source === 'ods';
+  const fitCount = H.in.length + G.in.length;
 
   return `
     <header class="p-head g-${n.group}">
@@ -126,19 +130,29 @@ function nutrientPanel(n) {
       </div>
       <button type="button" class="icon-btn" data-clear-sel aria-label="Close">×</button>
     </header>
-    <p class="role">${esc(n.role)}</p>
-    <p class="short"><strong>Without enough:</strong> ${esc(n.short)}</p>
-    ${n.note ? `<p class="note">${esc(n.note)}</p>` : ''}
-    ${limited ? `<p class="data-limit">Measured for ${measuredCount[n.id]} of ${foods.length} foods.</p>` : ''}
-    ${none ? `<p class="gap">None of the foods here are a good source that fits your choices.${outCount ? ' Fortified foods or a supplement may be worth asking a doctor or dietitian about.' : ''}</p>` : ''}
-    <p class="col-head"><span>Per serving</span><span>% DV, amount</span></p>
-    ${section('Rich sources', H)}
-    ${section('Good sources', G)}
-    <div class="panel-actions">
-      ${hiddenByLimit ? `<button type="button" class="link-btn" data-show-all>Show all ${hiddenByLimit + (showAll ? 0 : LIST_LIMIT)} foods</button>` : ''}
-      ${outCount ? `<button type="button" class="link-btn" data-toggle-out>${showExcluded ? 'Hide' : 'Show'} ${outCount} ${outCount === 1 ? 'food' : 'foods'} your choices leave out</button>` : ''}
-    </div>
-    <p class="p-foot"><a href="./why.html#${n.id}">Read why ${esc(n.name)} matters</a></p>`;
+    <details class="p-drop" data-drop="about"${openDrops.about ? ' open' : ''}>
+      <summary>About ${esc(n.name)}</summary>
+      <div class="p-drop-body">
+        <p class="role">${esc(n.role)}</p>
+        <p class="short"><strong>Without enough:</strong> ${esc(n.short)}</p>
+        ${n.note ? `<p class="note">${esc(n.note)}</p>` : ''}
+        <p class="p-foot"><a href="./why.html#${n.id}">Read why ${esc(n.name)} matters</a></p>
+      </div>
+    </details>
+    <details class="p-drop" data-drop="foods"${openDrops.foods ? ' open' : ''}>
+      <summary>Foods per serving <span class="p-drop-n">${fitCount} ${fitCount === 1 ? 'food' : 'foods'}</span></summary>
+      <div class="p-drop-body">
+        ${limited ? `<p class="data-limit">Measured for ${measuredCount[n.id]} of ${foods.length} foods.</p>` : ''}
+        ${none ? `<p class="gap">None of the foods here are a good source that fits your choices.${outCount ? ' Fortified foods or a supplement may be worth asking a doctor or dietitian about.' : ''}</p>` : ''}
+        <p class="col-head"><span>Per serving</span><span>% DV, amount</span></p>
+        ${section('Rich sources', H)}
+        ${section('Good sources', G)}
+        <div class="panel-actions">
+          ${hiddenByLimit ? `<button type="button" class="link-btn" data-show-all>Show all ${hiddenByLimit + (showAll ? 0 : LIST_LIMIT)} foods</button>` : ''}
+          ${outCount ? `<button type="button" class="link-btn" data-toggle-out>${showExcluded ? 'Hide' : 'Show'} ${outCount} ${outCount === 1 ? 'food' : 'foods'} your choices leave out</button>` : ''}
+        </div>
+      </div>
+    </details>`;
 }
 
 function foodPanel(f) {
@@ -279,6 +293,11 @@ document.addEventListener('click', (e) => {
   else if (t.hasAttribute('data-show-all')) { showAll = true; render(); }
   else if (t.hasAttribute('data-back')) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
+// <details> 'toggle' doesn't bubble, so listen in the capture phase.
+panel.addEventListener('toggle', (e) => {
+  const key = e.target.dataset?.drop;
+  if (key) openDrops[key] = e.target.open;
+}, true);
 window.addEventListener('hashchange', () => { sel = parseHash(); render(); });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && sel && !document.querySelector('dialog[open]')) select(null);
