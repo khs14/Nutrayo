@@ -148,7 +148,35 @@ function render() {
     const el = root.querySelector(refocus);
     (el && !el.disabled ? el : root.querySelector('.card.is-top'))?.focus({ preventScroll: true });
   }
+  fitCard();
 }
+
+/** On wide screens, size the card photo so the card and its buttons fit on screen. */
+const WIDE = matchMedia('(min-width: 900px)');
+const BODY_ROOM = 180; // px: label, up to 3 lines of text and 2 rows of nutrient chips
+function fitCard() {
+  const card = topCard();
+  root.classList.remove('is-fit');
+  if (!card || !WIDE.matches) return;
+  const photo = card.querySelector('.card-photo');
+  const actions = root.querySelector('.swipe-actions');
+  const top = card.getBoundingClientRect().top + window.scrollY;
+  // Reserve the same room for the text on every card (it's capped at 3 lines),
+  // so the photo keeps one size from card to card instead of jumping.
+  const body = Math.max(BODY_ROOM, card.offsetHeight - photo.offsetHeight);
+  const below = actions.offsetHeight + parseFloat(getComputedStyle(actions).marginTop) + 10;
+  const h = Math.round(Math.max(120, Math.min(340, innerHeight - top - body - below)));
+  root.style.setProperty('--photo-h', `${h}px`);
+  root.classList.add('is-fit');
+}
+// Web fonts can change the layout after the first draw. Never measure a card mid-swipe.
+document.fonts?.ready.then(() => { if (mode === 'swipe' && !busy) fitCard(); });
+let fitQueued = false;
+window.addEventListener('resize', () => {
+  if (fitQueued) return;
+  fitQueued = true;
+  requestAnimationFrame(() => { fitQueued = false; if (mode === 'swipe' && !busy) fitCard(); });
+});
 
 /* ---------- Choosing ---------- */
 function topCard() { return root.querySelector('.card.is-top'); }
@@ -293,7 +321,8 @@ document.addEventListener('keydown', (e) => {
 
 /* ---------- Mode tabs ---------- */
 const tabs = [...document.querySelectorAll('[data-mode]')];
-const panels = { swipe: root, tiers: document.getElementById('tiers') };
+// The tier panel's id isn't "tiers", so opening #tiers doesn't scroll past the tabs.
+const panels = { swipe: root, tiers: document.getElementById('tier-list') };
 let mode = location.hash === '#tiers' ? 'tiers' : 'swipe';
 const tierList = mountTierList(panels.tiers, { isActive: () => mode === 'tiers' });
 
