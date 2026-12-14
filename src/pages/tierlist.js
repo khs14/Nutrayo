@@ -157,19 +157,22 @@ export function mountTierList(root, { isActive = () => true } = {}) {
     const canShare = typeof navigator.canShare === 'function';
 
     root.innerHTML = `
+      <div class="tl-layout">
+      <div class="tl-main">
       <div class="lab-bar tl-bar">
         <p class="lab-left">${plural(ranked, 'food')} ranked${toRank ? `, ${toRank} liked to rank` : ''}</p>
+        <p class="lab-last tl-status">${status}</p>
         <div class="tl-tools">
           <button type="button" class="btn-mini" data-tl-undo ${undoStack.length ? '' : 'disabled'} title="Undo (Z)">Undo</button>
           <button type="button" class="btn-mini" data-tl-save ${ranked ? '' : 'disabled'}>Save image</button>
           ${canShare ? `<button type="button" class="btn-mini" data-tl-share ${ranked ? '' : 'disabled'}>Share</button>` : ''}
         </div>
       </div>
-      <p class="lab-last tl-status">${status}</p>
       <div class="tl-board" data-board>
         ${ROWS.map((r) => rowHTML(r, z[r.id])).join('')}
       </div>
       ${outside ? `<p class="note tl-outside">${plural(outside, 'food')} on your list ${outside === 1 ? "doesn't" : "don't"} fit your diet and allergy choices, so ${outside === 1 ? "it's" : "they're"} left off the board.</p>` : ''}
+      </div>
       <section class="tl-pool" data-zone="pool" aria-labelledby="tl-pool-title">
         <div class="tl-pool-head">
           <h2 id="tl-pool-title">Unranked</h2>
@@ -190,6 +193,7 @@ export function mountTierList(root, { isActive = () => true } = {}) {
             : `<p class="tl-none">${fold(queryText) || category !== 'all' ? 'No unranked foods match.' : 'Every food that fits your choices is on the board.'}</p>`}
         </div>
       </section>
+      </div>
       <p class="swipe-help tl-help">Drag a food onto a tier, or select it and pick a tier. With a food selected, press <kbd>S</kbd> <kbd>A</kbd> <kbd>B</kbd> <kbd>C</kbd> <kbd>D</kbd> <kbd>F</kbd>, <kbd>N</kbd> for never tried or <kbd>U</kbd> to unrank. <kbd>Z</kbd> undoes.</p>
       ${moveBarHTML()}`;
 

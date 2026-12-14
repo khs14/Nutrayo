@@ -15,16 +15,18 @@
   <header id="site-header" class="site-header"><!--header--></header>
   <div id="filters" class="filters" aria-label="Diet and allergy choices"><!--filters--></div>
   <main class="page page-lab">
-    <div class="intro prose">
-      <h1>Taste Lab</h1>
-      <p>Swipe right on foods you like and they go straight into My foods. Swipe left on ones you don't, or up on ones you'd like to try. Then rank them in the tier list, from S for heavenly to F for should be banned. This is about taste, not how nutritious a food is.</p>
-    </div>
-    <div class="lab-modes" role="tablist" aria-label="Taste Lab mode">
-      <button type="button" role="tab" id="tab-swipe" aria-controls="lab" aria-selected="true" data-mode="swipe">Swipe</button>
-      <button type="button" role="tab" id="tab-tiers" aria-controls="tiers" aria-selected="false" tabindex="-1" data-mode="tiers">Tier list</button>
+    <div class="intro lab-intro">
+      <div class="lab-title">
+        <h1>Taste Lab</h1>
+        <div class="lab-modes" role="tablist" aria-label="Taste Lab mode">
+          <button type="button" role="tab" id="tab-swipe" aria-controls="lab" aria-selected="true" data-mode="swipe">Swipe</button>
+          <button type="button" role="tab" id="tab-tiers" aria-controls="tier-list" aria-selected="false" tabindex="-1" data-mode="tiers">Tier list</button>
+        </div>
+      </div>
+      <p>Swipe on foods you like, dislike or want to try, then rank them from S to F. Liked foods go into My foods. It's about taste, not nutrition.</p>
     </div>
     <div id="lab" role="tabpanel" aria-labelledby="tab-swipe"></div>
-    <div id="tiers" role="tabpanel" aria-labelledby="tab-tiers" hidden></div>
+    <div id="tier-list" role="tabpanel" aria-labelledby="tab-tiers" hidden></div>
   </main>
   <footer class="site-footer"><!--footer--></footer>
   <script type="module" src="/src/pages/tastelab.js"></script>
