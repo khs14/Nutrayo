@@ -5,10 +5,14 @@ import { foodRow } from './ui.js';
 import { headerHTML, filtersHTML, icons } from './markup.js';
 
 // Drawer-only state: which list is waiting for confirmation, and what can be undone.
-let confirming = null; // 'like' | 'hide' | null
-let undo = null;       // { kind, ids } after a clear
+let confirming = null; // 'like' | 'hide' | 'try' | null
+let undo = null;       // { kind, before } after a clear: the values to put back
 
-const LIST = { like: { title: 'Liked', noun: 'liked' }, hide: { title: 'Hidden', noun: 'hidden' } };
+const LIST = {
+  like: { title: 'Liked', noun: 'liked' },
+  try: { title: 'Want to try', noun: 'want-to-try' },
+  hide: { title: 'Hidden', noun: 'hidden' },
+};
 
 function listHead(kind, count) {
   const { title, noun } = LIST[kind];
@@ -27,7 +31,7 @@ function listHead(kind, count) {
 
 function undoHTML(kind) {
   if (!undo || undo.kind !== kind) return '';
-  const n = undo.ids.length;
+  const n = Object.keys(undo.before).length;
   return `<p class="undo" role="status">Cleared ${n} ${LIST[kind].noun} ${n === 1 ? 'food' : 'foods'}.
     <button type="button" class="link-btn inline" data-clear-undo>Undo</button></p>`;
 }
@@ -35,6 +39,8 @@ function undoHTML(kind) {
 function savedHTML() {
   const liked = [...store.liked].map((id) => foodById[id]).filter(Boolean);
   const hidden = [...store.hidden].map((id) => foodById[id]).filter(Boolean);
+  const toTry = store.wantToTry.map((id) => foodById[id]).filter(Boolean);
+  const untry = (f) => `<button type="button" class="react untry" data-untry="${f.id}" title="Remove from want to try" aria-label="Remove ${f.name} from want to try">${icons.close}</button>`;
   return `
     <div class="drawer-head">
       <h2>Saved foods</h2>
@@ -47,6 +53,11 @@ function savedHTML() {
     ${liked.length
       ? `<ul class="food-list">${liked.map((f) => foodRow(f, { link: true })).join('')}</ul>`
       : '<p class="empty-note">Tap the heart next to any food to keep it here.</p>'}
+    ${listHead('try', toTry.length)}
+    ${undoHTML('try')}
+    ${toTry.length
+      ? `<ul class="food-list">${toTry.map((f) => foodRow(f, { link: true, extra: untry(f) })).join('')}</ul>`
+      : '<p class="empty-note">Swipe up on a food in <a href="./taste-lab.html">Taste Lab</a> to save it here.</p>'}
     ${listHead('hide', hidden.length)}
     ${undoHTML('hide')}
     ${hidden.length
@@ -95,6 +106,7 @@ export function mountShell(page) {
     else if (t.hasAttribute('data-clear')) store.clearFilters();
     else if (t.dataset.like) store.toggleLike(t.dataset.like);
     else if (t.dataset.hide) store.toggleHidden(t.dataset.hide);
+    else if (t.dataset.untry) store.setTaste(t.dataset.untry, null);
     else if (t.hasAttribute('data-open-saved')) {
       confirming = null; undo = null;
       dialog.innerHTML = savedHTML();
@@ -111,13 +123,13 @@ export function mountShell(page) {
     } else if (t.dataset.clearConfirm) {
       const kind = t.dataset.clearConfirm;
       confirming = null;
-      const ids = store.clearReactions(kind);
-      undo = { kind, ids };
+      const before = store.clearReactions(kind);
+      undo = { kind, before };
       dialog.innerHTML = savedHTML(); // redraw now that Undo is known
       dialog.querySelector('[data-clear-undo]')?.focus();
     } else if (t.hasAttribute('data-clear-undo') && undo) {
-      const { kind, ids } = undo; undo = null;
-      store.restoreReactions(kind, ids);
+      const { kind, before } = undo; undo = null;
+      store.restoreReactions(kind, before);
       dialog.querySelector(`[data-clear-ask="${kind}"]`)?.focus();
     }
   });

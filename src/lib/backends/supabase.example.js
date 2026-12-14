@@ -27,8 +27,7 @@ export function createSupabaseBackend(supabase, userId) {
       ]);
       return {
         prefs: prefsRow ? { diet: prefsRow.diet, avoid: prefsRow.avoid } : undefined,
-        liked: (reactions || []).filter((r) => r.reaction === 'like').map((r) => r.food_id),
-        hidden: (reactions || []).filter((r) => r.reaction === 'hide').map((r) => r.food_id),
+        reactions: Object.fromEntries((reactions || []).map((r) => [r.food_id, r.reaction])),
       };
     },
 
@@ -36,16 +35,16 @@ export function createSupabaseBackend(supabase, userId) {
       await supabase.from('preferences').upsert({ user_id: userId, diet: prefs.diet, avoid: prefs.avoid });
     },
 
-    async clearReactions(kind) {
-      await supabase.from('food_reactions').delete().eq('user_id', userId).eq('reaction', kind);
-    },
-
-    async setReaction(foodId, reaction) {
-      if (reaction === null) {
-        await supabase.from('food_reactions').delete().eq('user_id', userId).eq('food_id', foodId);
-      } else {
-        await supabase.from('food_reactions').upsert({ user_id: userId, food_id: foodId, reaction });
-      }
+    /** changes: { [foodId]: value | null } (values listed in src/lib/taste.js) */
+    async setReactions(changes) {
+      const entries = Object.entries(changes);
+      const removed = entries.filter(([, v]) => v == null).map(([id]) => id);
+      const upserts = entries.filter(([, v]) => v != null)
+        .map(([food_id, reaction]) => ({ user_id: userId, food_id, reaction, updated_at: new Date().toISOString() }));
+      await Promise.all([
+        removed.length && supabase.from('food_reactions').delete().eq('user_id', userId).in('food_id', removed),
+        upserts.length && supabase.from('food_reactions').upsert(upserts),
+      ]);
     },
   };
 }

@@ -11,8 +11,10 @@ create table preferences (
 create table food_reactions (
   user_id uuid references auth.users on delete cascade,
   food_id text not null,                       -- matches "id" in src/data/foods.json
-  reaction text not null check (reaction in ('like', 'hide')),
+  -- what the user thinks of the food; see src/lib/taste.js
+  reaction text not null check (reaction in ('like', 'hide', 'S', 'A', 'B', 'C', 'D', 'F', 'try', 'new')),
   created_at timestamptz not null default now(),
+  updated_at timestamptz not null default now(),
   primary key (user_id, food_id)
 );
 

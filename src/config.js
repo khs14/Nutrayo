@@ -8,6 +8,9 @@ export const CONTACT = {
   website: 'https://kaustubhsethi.com/',
 };
 
+/** The live site, printed on shared images such as the tier list. */
+export const SITE_URL = 'https://khs14.github.io/Nutrayo/';
+
 /** mailto: link with a prefilled subject (and optional body). */
 export function mailto(subject = 'Nutrayo feedback', body = '') {
   const q = [`subject=${encodeURIComponent(subject)}`];

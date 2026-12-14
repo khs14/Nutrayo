@@ -1,4 +1,7 @@
 // Guest-mode backend: saves to this browser only.
+//
+// Stored shape: { prefs, reactions: { [foodId]: value } }. Older saves had
+// separate `liked` and `hidden` arrays; they are converted on first load.
 const KEY = 'nutrayo:v1';
 const OLD_KEY = 'nutrient-table:v1'; // name before the rename; migrated once
 
@@ -12,11 +15,20 @@ try {
 }
 
 function read() {
+  let d;
   try {
-    return JSON.parse(localStorage.getItem(KEY)) || {};
+    d = JSON.parse(localStorage.getItem(KEY)) || {};
   } catch {
-    return {};
+    d = {};
   }
+  if (!d.reactions && (d.liked || d.hidden)) {
+    const reactions = {};
+    for (const id of d.hidden || []) reactions[id] = 'hide';
+    for (const id of d.liked || []) reactions[id] = 'like';
+    d = { prefs: d.prefs, reactions };
+    write(d);
+  }
+  return d;
 }
 function write(data) {
   try {
@@ -30,24 +42,23 @@ export const localBackend = {
   name: 'guest',
   async load() {
     const d = read();
-    return { prefs: d.prefs, liked: d.liked || [], hidden: d.hidden || [] };
+    return { prefs: d.prefs, reactions: d.reactions || {} };
   },
   async savePrefs(prefs) {
     write({ ...read(), prefs });
   },
-  async setReaction(foodId, reaction) {
+  async setReactions(changes) {
     const d = read();
-    const liked = new Set(d.liked || []);
-    const hidden = new Set(d.hidden || []);
-    liked.delete(foodId);
-    hidden.delete(foodId);
-    if (reaction === 'like') liked.add(foodId);
-    if (reaction === 'hide') hidden.add(foodId);
-    write({ ...d, liked: [...liked], hidden: [...hidden] });
+    const reactions = { ...(d.reactions || {}) };
+    for (const [id, v] of Object.entries(changes)) {
+      delete reactions[id]; // re-adding keeps the newest change last, as in the store
+      if (v != null) reactions[id] = v;
+    }
+    write({ ...d, reactions });
   },
-  async clearReactions(kind) {
-    const d = read();
-    write({ ...d, [kind === 'like' ? 'liked' : 'hidden']: [] });
+  /** Calls fn when another tab of this site changes the saved data. */
+  onExternalChange(fn) {
+    window.addEventListener('storage', (e) => { if (e.key === KEY) fn(); });
   },
   /** Used later to copy guest choices into a new account on first login. */
   exportAll() {

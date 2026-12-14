@@ -12,6 +12,21 @@ export const symbolHTML = (s) => esc(s).replace(/^([A-Za-zω])(\d+)$/, '$1<sub>$
 
 export { icons };
 
+// One polite live region per page for short spoken updates ("Kale: S tier").
+// It stays in the page while the content around it is redrawn, so screen
+// readers notice when its text changes.
+let live = null;
+export function announce(text) {
+  if (!live) {
+    live = document.createElement('p');
+    live.className = 'sr-only';
+    live.setAttribute('role', 'status');
+    document.body.append(live);
+  }
+  live.textContent = '';
+  setTimeout(() => { live.textContent = text; }, 60); // clear first, so the same text is read again
+}
+
 export function reactionButtons(food) {
   const liked = store.liked.has(food.id);
   const hidden = store.hidden.has(food.id);
@@ -28,7 +43,7 @@ export function reactionButtons(food) {
  * One food line. With `nutrientId` it shows %DV and amount per serving.
  * `link` makes the name a link to the table page instead of an in-page button.
  */
-export function foodRow(food, { nutrientId, link = false } = {}) {
+export function foodRow(food, { nutrientId, link = false, extra = '' } = {}) {
   const reason = excludedReason(food, store.prefs, store.hidden);
   const level = nutrientId ? levelOf(food, nutrientId) : null;
   const nameEl = link
@@ -46,5 +61,6 @@ export function foodRow(food, { nutrientId, link = false } = {}) {
       </span>
       ${amount}
       ${reactionButtons(food)}
+      ${extra}
     </li>`;
 }

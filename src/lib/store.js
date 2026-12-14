@@ -1,22 +1,28 @@
-// App state for user choices: diet/allergy filters, liked foods, hidden foods.
+// App state for user choices: diet/allergy filters and what the user thinks of
+// each food (see taste.js for the values).
 //
 // The UI only talks to this store. Where the data is saved is decided by a
-// "backend" object with four methods. Today that's the browser (guest mode).
-// When you add login, write a Supabase backend with the same methods and call
+// "backend" object. Today that's the browser (guest mode). When you add login,
+// write a Supabase backend with the same methods and call
 // store.useBackend(supabaseBackend) after sign-in. No page code changes.
 //
 // Backend interface (all async):
-//   load()                         -> { prefs, liked: string[], hidden: string[] }
-//   savePrefs(prefs)               -> void
-//   setReaction(foodId, reaction)  -> void   reaction: 'like' | 'hide' | null
-//   clearReactions(kind)           -> void   optional; 'like' | 'hide' (falls back to setReaction per food)
-//   name                           -> 'guest' | 'account'
+//   load()                     -> { prefs, reactions: { [foodId]: value } }
+//   savePrefs(prefs)           -> void
+//   setReactions(changes)      -> void   changes: { [foodId]: value | null }
+//   onExternalChange(fn)       -> optional; call fn when another tab changed the data
+//   name                       -> 'guest' | 'account'
+//
+// `liked` and `hidden` are kept as Sets derived from the taste values, so pages
+// that only care about "in My foods" or "hidden" don't need to know about tiers.
 import { localBackend } from './backends/local.js';
+import { VALUES, isLiked, isDisliked } from './taste.js';
 
 const DEFAULT_PREFS = { diet: 'all', avoid: [] };
 
 const state = {
   prefs: { ...DEFAULT_PREFS },
+  taste: new Map(),
   liked: new Set(),
   hidden: new Set(),
   backend: localBackend,
@@ -24,24 +30,53 @@ const state = {
 const listeners = new Set();
 const emit = () => listeners.forEach((fn) => fn(state));
 
+function index(id) {
+  const v = state.taste.get(id);
+  state.liked.delete(id);
+  state.hidden.delete(id);
+  if (isLiked(v)) state.liked.add(id);
+  if (isDisliked(v)) state.hidden.add(id);
+}
+
+const watched = new WeakSet();
 async function loadFrom(backend) {
   const data = await backend.load();
   state.backend = backend;
+  if (backend.onExternalChange && !watched.has(backend)) {
+    watched.add(backend);
+    backend.onExternalChange(() => { if (state.backend === backend) loadFrom(backend); });
+  }
   state.prefs = { ...DEFAULT_PREFS, ...(data.prefs || {}) };
-  state.liked = new Set(data.liked || []);
-  state.hidden = new Set(data.hidden || []);
+  state.taste = new Map(Object.entries(data.reactions || {}).filter(([, v]) => VALUES.has(v)));
+  state.liked = new Set();
+  state.hidden = new Set();
+  for (const id of state.taste.keys()) index(id);
   emit();
 }
 
-function persistReaction(foodId) {
-  const r = state.liked.has(foodId) ? 'like' : state.hidden.has(foodId) ? 'hide' : null;
-  state.backend.setReaction(foodId, r).catch((e) => console.error('Save failed', e));
+/** Apply { id: value|null } in one go, save it and notify. Returns the previous values. */
+function apply(changes) {
+  const before = {};
+  for (const [id, v] of Object.entries(changes)) {
+    if (v != null && !VALUES.has(v)) throw new Error(`Unknown taste value: ${v}`);
+    before[id] = state.taste.get(id) ?? null;
+    // Delete first, so a changed food moves to the end: the tier list shows
+    // each tier in the order foods were put there.
+    state.taste.delete(id);
+    if (v != null) state.taste.set(id, v);
+    index(id);
+  }
+  state.backend.setReactions(changes).catch((e) => console.error('Save failed', e));
+  emit();
+  return before;
 }
 
 export const store = {
   get prefs() { return state.prefs; },
   get liked() { return state.liked; },
   get hidden() { return state.hidden; },
+  /** Map of foodId -> taste value, for every food the user has an opinion on. */
+  get tastes() { return state.taste; },
   get mode() { return state.backend.name; },
 
   init: () => loadFrom(localBackend),
@@ -69,44 +104,36 @@ export const store = {
     emit();
   },
 
-  /** Like/unlike. Liking a hidden food un-hides it. */
+  taste: (foodId) => state.taste.get(foodId) ?? null,
+  /** Set one food's taste value (null clears it). Returns the previous value. */
+  setTaste: (foodId, value) => apply({ [foodId]: value })[foodId],
+  /** Set several at once, e.g. to undo. Returns the previous values. */
+  setTastes: (changes) => apply(changes),
+
+  /** Heart button. Unliking a ranked food clears its rank too. */
   toggleLike(foodId) {
-    if (state.liked.has(foodId)) state.liked.delete(foodId);
-    else { state.liked.add(foodId); state.hidden.delete(foodId); }
-    persistReaction(foodId);
-    emit();
+    apply({ [foodId]: state.liked.has(foodId) ? null : 'like' });
   },
-  /** Hide/unhide ("I don't like this"). Hiding a liked food un-likes it. */
+  /** Hide button ("I don't like this"). Same as disliking. */
   toggleHidden(foodId) {
-    if (state.hidden.has(foodId)) state.hidden.delete(foodId);
-    else { state.hidden.add(foodId); state.liked.delete(foodId); }
-    persistReaction(foodId);
-    emit();
+    apply({ [foodId]: state.hidden.has(foodId) ? null : 'hide' });
   },
 
+  /** Food ids the user wants to try. */
+  get wantToTry() { return [...state.taste].filter(([, v]) => v === 'try').map(([id]) => id); },
+
   /**
-   * Remove every liked ('like') or hidden ('hide') food. Returns the ids that
-   * were removed, so the caller can offer Undo with restoreReactions().
+   * Remove every liked ('like'), hidden ('hide') or want-to-try ('try') food,
+   * ranked ones included. Returns the previous values, so the caller can offer
+   * Undo with restoreReactions().
    */
   clearReactions(kind) {
-    const set = kind === 'like' ? state.liked : state.hidden;
-    const removed = [...set];
-    if (!removed.length) return removed;
-    set.clear();
-    const save = state.backend.clearReactions
-      ? state.backend.clearReactions(kind)
-      : Promise.all(removed.map((id) => state.backend.setReaction(id, null)));
-    save.catch((e) => console.error('Save failed', e));
-    emit();
-    return removed;
+    const ids = kind === 'try' ? store.wantToTry : [...(kind === 'like' ? state.liked : state.hidden)];
+    if (!ids.length) return {};
+    return apply(Object.fromEntries(ids.map((id) => [id, null])));
   },
-  /** Put back foods removed by clearReactions(). */
-  restoreReactions(kind, ids) {
-    for (const id of ids) {
-      if (kind === 'like') { state.liked.add(id); state.hidden.delete(id); }
-      else { state.hidden.add(id); state.liked.delete(id); }
-      persistReaction(id);
-    }
-    emit();
+  /** Put back values returned by clearReactions(). */
+  restoreReactions(_kind, before) {
+    apply(before);
   },
 };

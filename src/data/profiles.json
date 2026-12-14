@@ -1,0 +1,2882 @@
+{
+ "alfalfa-sprouts": {
+  "bio": "Small, crunchy and I show up to every sandwich party.",
+  "bring": "A fresh, green crunch for almost no effort. I'm more about texture than big numbers.",
+  "chance": "I'll turn a plain sandwich into one with a little personality.",
+  "prompt": [
+   "friends",
+   "Delicate. Handle with clean hands."
+  ],
+  "use": "Pile into sandwiches, wraps and salads. Rinse well; cooking them is safest for children, older adults and pregnant people."
+ },
+ "amaranth-leaves": {
+  "bio": "Leafy, loyal and very underrated.",
+  "bring": "Vitamin K, vitamin C and manganese, with calcium, iron and folate tagging along.",
+  "chance": "I'll wilt into your curry like I was always meant to be there.",
+  "prompt": [
+   "fact",
+   "My seeds are a grain too. Overachiever runs in the family."
+  ],
+  "use": "Stir-fry with garlic, add to dals and soups, or steam like spinach. Young leaves can go in salads."
+ },
+ "artichoke": {
+  "bio": "Tough outside, tender heart. Worth the effort.",
+  "bring": "Copper, plus fiber, folate, magnesium and vitamin K.",
+  "chance": "Peel me leaf by leaf and you'll find the best part in the middle.",
+  "prompt": [
+   "swipe",
+   "...enjoy a project that ends with a snack."
+  ],
+  "use": "Steam or boil whole for 25 to 40 minutes, then pull off leaves and scrape them with your teeth. Trim the fuzzy choke before eating the heart."
+ },
+ "arugula": {
+  "bio": "Peppery. I like to keep things interesting.",
+  "bring": "Vitamin K, folate and vitamin C, with a bit of calcium and vitamin A.",
+  "chance": "I'll add a kick to your pizza, pasta or plain old salad.",
+  "prompt": [
+   "friends",
+   "A little spicy, a lot of fun."
+  ],
+  "use": "Eat raw in salads and sandwiches, pile onto pizza after baking, or wilt into pasta."
+ },
+ "asparagus": {
+  "bio": "Tall, green and always in season by spring.",
+  "bring": "Folate and vitamin K, with a side of copper.",
+  "chance": "Roast me for ten minutes and I'll be the best part of dinner.",
+  "prompt": [
+   "flag",
+   "I tell you when I'm fresh: tight tips and firm stalks."
+  ],
+  "use": "Snap off the woody ends. Roast, grill, steam or shave raw into salads."
+ },
+ "bamboo-shoots": {
+  "bio": "Crunchy, mild and great at blending in.",
+  "bring": "A gentle crunch with a little copper, thiamin and vitamin B6.",
+  "chance": "I'll bring the satisfying crunch to your stir-fry.",
+  "prompt": [
+   "fact",
+   "I can grow ridiculously fast. Patience is not my style."
+  ],
+  "use": "Fresh shoots must be peeled and boiled before eating. Canned ones are already cooked; rinse and add to stir-fries and curries."
+ },
+ "green-beans": {
+  "bio": "Snappy, dependable and great at family dinners.",
+  "bring": "Vitamin K, plus manganese and vitamin C.",
+  "chance": "I'll show up crisp and bright green, every time.",
+  "prompt": [
+   "date",
+   "A potluck. Everyone's happy to see me."
+  ],
+  "use": "Trim the ends. Steam, blanch, roast or stir-fry until bright green and just tender."
+ },
+ "beet-greens": {
+  "bio": "The top half of the beet, and honestly the overachiever.",
+  "bring": "Vitamin K, vitamin A, folate and manganese, with iron and magnesium.",
+  "chance": "Don't throw me away with the stems. Sauté me instead.",
+  "prompt": [
+   "fact",
+   "I come free with every bunch of beets."
+  ],
+  "use": "Wash well and sauté with garlic and olive oil, or add to soups and pasta. Stems cook a little longer than leaves."
+ },
+ "beetroot": {
+  "bio": "Earthy, sweet and I paint everything pink.",
+  "bring": "Folate, with a little copper.",
+  "chance": "I'll roast into something sweet, or grate raw into a bright salad.",
+  "prompt": [
+   "friends",
+   "Colourful. I leave a mark (on your cutting board)."
+  ],
+  "use": "Roast whole wrapped in foil, boil, or grate raw. Pairs well with citrus, yogurt and nuts."
+ },
+ "bok-choy": {
+  "bio": "Crisp stems, soft leaves, best of both worlds.",
+  "bring": "Vitamin K, vitamin A and vitamin C, with some folate.",
+  "chance": "Three minutes in a hot pan with garlic and I'm yours.",
+  "prompt": [
+   "looking",
+   "Someone who appreciates a quick stir-fry."
+  ],
+  "use": "Halve or slice and stir-fry, steam or add to noodle soups. Rinse between the stems where grit hides."
+ },
+ "broccoli": {
+  "bio": "Tiny trees, big personality.",
+  "bring": "Vitamin C and vitamin K, plus folate and pantothenic acid.",
+  "chance": "Roast me until the edges crisp and you'll never boil me again.",
+  "prompt": [
+   "flag",
+   "I'm the same great me raw, steamed or roasted."
+  ],
+  "use": "Eat raw with dips, steam for 4 to 5 minutes, or roast hot until browned. Peel and slice the stem too."
+ },
+ "broccoli-rabe": {
+  "bio": "Bitter? I prefer \"complex\".",
+  "bring": "Vitamin K, with iron, vitamin C, vitamin A, folate and more.",
+  "chance": "Blanch me first and I'll mellow into a great pasta partner.",
+  "prompt": [
+   "swipe",
+   "...like flavours with a bit of attitude."
+  ],
+  "use": "Blanch for a minute to soften the bitterness, then sauté with garlic and chili. Classic with pasta or beans."
+ },
+ "chinese-broccoli-gai-lan": {
+  "bio": "Leafy, glossy and great with a little sauce.",
+  "bring": "Vitamin K, vitamin C and folate, with some riboflavin.",
+  "chance": "Steam me and drizzle me with a savory sauce. That's all it takes.",
+  "prompt": [
+   "date",
+   "Dim sum. I always get ordered."
+  ],
+  "use": "Steam or blanch whole, then dress with a savory sauce and garlic oil. Stems stay crisp-tender."
+ },
+ "brussels-sprouts": {
+  "bio": "I'm not the sprout you remember. I've grown.",
+  "bring": "Vitamin K and vitamin C, with fiber, folate and vitamin B6.",
+  "chance": "Roast me cut-side down and taste the redemption arc.",
+  "prompt": [
+   "friends",
+   "Misunderstood as a kid, a crowd favourite now."
+  ],
+  "use": "Halve and roast at high heat until crispy, or shave raw into salads. Avoid overboiling."
+ },
+ "burdock-root": {
+  "bio": "Long, earthy and a little mysterious.",
+  "bring": "Fiber and vitamin B6 in a crunchy package.",
+  "chance": "I'll add a nutty, earthy crunch to your stir-fries and soups.",
+  "prompt": [
+   "fact",
+   "My burrs are said to have inspired hook-and-loop fasteners."
+  ],
+  "use": "Scrub, peel and slice thinly. Soak in water to stop browning, then stir-fry, braise or add to soups."
+ },
+ "green-cabbage": {
+  "bio": "Humble, sturdy and lasts for weeks in the fridge.",
+  "bring": "Vitamin C and vitamin K, without fuss.",
+  "chance": "I'll be your slaw, your soup, your stir-fry. Flexible.",
+  "prompt": [
+   "flag",
+   "Low maintenance and always there when you need me."
+  ],
+  "use": "Shred raw for slaw, stir-fry, braise or add to soups. Ferments into sauerkraut and kimchi."
+ },
+ "red-cabbage": {
+  "bio": "Purple, crunchy and photogenic.",
+  "bring": "Vitamin C and vitamin K, plus manganese.",
+  "chance": "I'll add colour to your plate and crunch to your tacos.",
+  "prompt": [
+   "fact",
+   "Add a little lemon and I turn brighter pink. Science!"
+  ],
+  "use": "Shred raw into salads and slaws, quick-pickle, or braise with apple and vinegar."
+ },
+ "savoy-cabbage": {
+  "bio": "Crinkly leaves, soft heart.",
+  "bring": "Vitamin C and vitamin K, plus folate.",
+  "chance": "My leaves make perfect wraps for your favourite fillings.",
+  "prompt": [
+   "friends",
+   "Textured and tender. Tough to pin down."
+  ],
+  "use": "Use whole leaves for rolls, shred into soups and stir-fries, or sauté with butter or oil."
+ },
+ "napa-cabbage": {
+  "bio": "Mild, juicy and kimchi's best friend.",
+  "bring": "Vitamin C and vitamin K, plus vitamin B6 and folate.",
+  "chance": "I'll soak up any flavour you throw at me.",
+  "prompt": [
+   "date",
+   "A dumpling-making night."
+  ],
+  "use": "Slice into salads and stir-fries, add to soups and hot pots, or ferment into kimchi."
+ },
+ "carrot": {
+  "bio": "Sweet, crunchy and great with dip.",
+  "bring": "Vitamin A. Lots of it.",
+  "chance": "I'll be your snack, your soup and your cake.",
+  "prompt": [
+   "friends",
+   "Reliable. Orange. Always in the fridge."
+  ],
+  "use": "Eat raw as sticks, grate into salads, roast with honey or spices, or blend into soups."
+ },
+ "cauliflower": {
+  "bio": "I can be rice, pizza crust or just myself.",
+  "bring": "Vitamin C and folate, with vitamin K and pantothenic acid.",
+  "chance": "Roast me whole with spices and I'll steal the show.",
+  "prompt": [
+   "friends",
+   "A shape-shifter. Very adaptable."
+  ],
+  "use": "Roast florets or a whole head, steam, mash, or grate into rice-sized pieces."
+ },
+ "celeriac": {
+  "bio": "Not much to look at, but wait till you taste me.",
+  "bring": "Vitamin K in a creamy, celery-flavoured root.",
+  "chance": "Mash me or roast me and I'll surprise you.",
+  "prompt": [
+   "swipe",
+   "...don't judge a root by its knobbly skin."
+  ],
+  "use": "Peel thickly, then roast, mash, add to soups or grate raw into a remoulade."
+ },
+ "celery": {
+  "bio": "Crunchy, refreshing and always up for a dip.",
+  "bring": "Vitamin K and a satisfying crunch.",
+  "chance": "I'll quietly make your soups taste better.",
+  "prompt": [
+   "fact",
+   "I'm one third of the classic soup base with onion and carrot."
+  ],
+  "use": "Snack raw with peanut butter or dips, or dice into soups, stews and stuffing."
+ },
+ "swiss-chard": {
+  "bio": "Rainbow stems, big leaves, bright attitude.",
+  "bring": "Vitamin K, vitamin A and vitamin C, with magnesium, copper and vitamin E.",
+  "chance": "I'll brighten up your pasta and your plate.",
+  "prompt": [
+   "friends",
+   "Colourful and a bit extra."
+  ],
+  "use": "Sauté stems first, then leaves. Great with garlic, in frittatas, soups and pasta."
+ },
+ "chayote": {
+  "bio": "Mild, crisp and secretly a squash.",
+  "bring": "A little copper and folate, and a very easy-going nature.",
+  "chance": "I'll fit into any dish without complaining.",
+  "prompt": [
+   "friends",
+   "Chill. I go with anything."
+  ],
+  "use": "Peel if the skin is tough. Slice raw into salads, or sauté, stuff or add to soups and curries."
+ },
+ "collard-greens": {
+  "bio": "Big leaves, Southern charm.",
+  "bring": "Vitamin K, vitamin A, vitamin C, folate and manganese, with calcium and fiber.",
+  "chance": "Cook me low and slow and I'll melt your heart.",
+  "prompt": [
+   "date",
+   "A long Sunday lunch."
+  ],
+  "use": "Remove tough stems. Braise slowly, sauté in ribbons, or use whole leaves as wraps."
+ },
+ "sweet-corn": {
+  "bio": "Sweet, sunny and best eaten off the cob.",
+  "bring": "A sweet crunch with some pantothenic acid.",
+  "chance": "Grill me in summer and add a squeeze of lime.",
+  "prompt": [
+   "flag",
+   "I come in my own wrapper."
+  ],
+  "use": "Boil or grill on the cob, cut kernels into salads and salsas, or add to soups."
+ },
+ "garden-cress": {
+  "bio": "Tiny leaves, big peppery bite.",
+  "bring": "Vitamin K, vitamin A, vitamin C and manganese, with folate and more.",
+  "chance": "Sprinkle me on eggs or sandwiches and wake up your taste buds.",
+  "prompt": [
+   "fact",
+   "I can grow on a damp paper towel on your windowsill."
+  ],
+  "use": "Snip over sandwiches, eggs, soups and salads. Best raw."
+ },
+ "cucumber": {
+  "bio": "Cool, calm and mostly water.",
+  "bring": "Refreshment, crunch and a bit of vitamin K.",
+  "chance": "I'll keep things cool on a hot day.",
+  "prompt": [
+   "friends",
+   "So chill. Literally."
+  ],
+  "use": "Slice into salads and sandwiches, blend into yogurt dips, or quick-pickle."
+ },
+ "dandelion-greens": {
+  "bio": "Yes, the one from your lawn. Glow-up complete.",
+  "bring": "Vitamin K, vitamin A and vitamin C, with calcium, iron and fiber.",
+  "chance": "Pair me with something rich and I'll balance it out.",
+  "prompt": [
+   "swipe",
+   "...can handle a little bitterness."
+  ],
+  "use": "Buy from a shop or pick only from unsprayed places. Use young leaves raw in salads, or sauté older ones."
+ },
+ "moringa-leaves": {
+  "bio": "Small leaves, very big résumé.",
+  "bring": "Vitamin A, vitamin C, vitamin B6, riboflavin and manganese, with protein, calcium and iron.",
+  "chance": "Toss me into dal or soup at the end and I'll do the rest.",
+  "prompt": [
+   "fact",
+   "My tree is nicknamed the 'drumstick tree' for its long pods."
+  ],
+  "use": "Strip leaves from stems and add to dals, soups, curries and omelettes near the end of cooking."
+ },
+ "eggplant": {
+  "bio": "Glossy, purple and a sponge for flavour.",
+  "bring": "Not big on vitamins, but I bring silky texture and soak up sauces.",
+  "chance": "Roast me until soft and smoky and I'll be your new favourite dip.",
+  "prompt": [
+   "friends",
+   "Absorbent. I take in everything you tell me."
+  ],
+  "use": "Roast, grill, bake into lasagna or curry, or char whole and mash into baba ganoush. Cook until fully soft."
+ },
+ "curly-endive": {
+  "bio": "Frizzy hair, don't care.",
+  "bring": "Vitamin K and folate, with manganese and vitamin A.",
+  "chance": "Dress me with something warm and I'll mellow right out.",
+  "prompt": [
+   "swipe",
+   "...like a salad with some bite."
+  ],
+  "use": "Use in salads with warm dressings, or wilt into soups and beans."
+ },
+ "belgian-endive": {
+  "bio": "Sleek, crisp and naturally shaped like a spoon.",
+  "bring": "A crisp, slightly bitter crunch.",
+  "chance": "Fill my leaves with something tasty and I'll be the snack of the party.",
+  "prompt": [
+   "fact",
+   "I'm grown in the dark to keep me pale."
+  ],
+  "use": "Separate leaves for dipping or filling, slice into salads, or halve and braise."
+ },
+ "fennel-bulb": {
+  "bio": "Crunchy, fresh and a little anise-y.",
+  "bring": "A bright crunch with some vitamin C.",
+  "chance": "Shave me thin with orange and I'll make a salad feel fancy.",
+  "prompt": [
+   "friends",
+   "Unique. You'll know me when you taste me."
+  ],
+  "use": "Slice thinly raw into salads, or roast and braise until sweet. The fronds work like a herb."
+ },
+ "grape-leaves": {
+  "bio": "I'm a wrap, a vibe and a lot of nutrients.",
+  "bring": "Vitamin A, vitamin K, calcium, fiber, copper and more. Big résumé.",
+  "chance": "Roll me around rice and herbs and you'll have a party.",
+  "prompt": [
+   "fact",
+   "I'm the wrapper in dolmas."
+  ],
+  "use": "Usually bought brined in jars. Rinse, then roll around seasoned rice, grains or meat and simmer."
+ },
+ "hearts-of-palm": {
+  "bio": "Tender, mild and a bit fancy.",
+  "bring": "Potassium, zinc, copper and vitamin B6.",
+  "chance": "Slice me into a salad and I'll make it feel like a holiday.",
+  "prompt": [
+   "friends",
+   "Smooth. A little bit tropical."
+  ],
+  "use": "Usually bought canned or jarred. Slice into salads, or use as a mild, tender topping."
+ },
+ "jerusalem-artichoke": {
+  "bio": "Not from Jerusalem. Not an artichoke. Still great.",
+  "bring": "A nutty crunch with iron, copper and thiamin.",
+  "chance": "Roast me until golden and I'll taste sweet and nutty.",
+  "prompt": [
+   "fact",
+   "I'm related to the sunflower."
+  ],
+  "use": "Scrub, slice and roast, or mash and add to soups. Start with small portions if you're new to them."
+ },
+ "kale": {
+  "bio": "I've been on every wellness list since forever.",
+  "bring": "Vitamin K, vitamin A, vitamin C, riboflavin and manganese, plus calcium and fiber.",
+  "chance": "Massage me with lemon and I'll soften right up.",
+  "prompt": [
+   "friends",
+   "Popular. A little extra. Worth it."
+  ],
+  "use": "Strip leaves from stems. Massage raw with dressing, sauté, add to soups, or bake into crispy chips."
+ },
+ "kohlrabi": {
+  "bio": "I look like an alien. I taste like a sweet broccoli stem.",
+  "bring": "Vitamin C, plus fiber and copper.",
+  "chance": "Slice me into sticks and I'll be your crunchiest snack.",
+  "prompt": [
+   "swipe",
+   "...love a good plot twist."
+  ],
+  "use": "Peel the tough skin. Eat raw in sticks or slaw, or roast and sauté."
+ },
+ "leeks": {
+  "bio": "A gentler onion with a long, elegant figure.",
+  "bring": "Vitamin K, with vitamin C, folate and manganese.",
+  "chance": "Melt me slowly in butter and I'll make any soup silky.",
+  "prompt": [
+   "flag",
+   "I'm mild. No tears here."
+  ],
+  "use": "Wash well between layers. Slice and sauté gently for soups, pies, risottos and quiches."
+ },
+ "lentil-sprouts": {
+  "bio": "Crunchy, fresh and full of potential.",
+  "bring": "A fresh crunch in a small serving.",
+  "chance": "Toss me into a salad for a nutty bite.",
+  "prompt": [
+   "fact",
+   "I'm a lentil that decided to grow up."
+  ],
+  "use": "Add to salads and wraps, or lightly stir-fry. Cooking is safest for children, older adults and pregnant people."
+ },
+ "butterhead-lettuce": {
+  "bio": "Soft, buttery leaves and a gentle soul.",
+  "bring": "Vitamin K, with folate and vitamin A.",
+  "chance": "Use my leaves as cups and I'll hold your fillings.",
+  "prompt": [
+   "friends",
+   "Soft-hearted."
+  ],
+  "use": "Use whole leaves for wraps and cups, or tear into delicate salads."
+ },
+ "romaine-lettuce": {
+  "bio": "Crisp, sturdy and the star of the Caesar.",
+  "bring": "Vitamin K and vitamin A, plus folate.",
+  "chance": "Grill me for a minute and you'll see a different side of me.",
+  "prompt": [
+   "flag",
+   "I hold my crunch under pressure (and dressing)."
+  ],
+  "use": "Chop into salads, use leaves as wraps, or halve and briefly grill."
+ },
+ "green-leaf-lettuce": {
+  "bio": "Ruffled, fresh and easy to get along with.",
+  "bring": "Vitamin K and vitamin A, with some vitamin C.",
+  "chance": "I'll be the fresh layer in every sandwich you make.",
+  "prompt": [
+   "looking",
+   "A good dressing. Is that too much to ask?"
+  ],
+  "use": "Tear into salads, layer in sandwiches and burgers, or use as wraps."
+ },
+ "iceberg-lettuce": {
+  "bio": "All crunch, no drama.",
+  "bring": "Maximum crunch and refreshment, with a little vitamin K.",
+  "chance": "Cut me into a wedge and I'll hold any dressing you like.",
+  "prompt": [
+   "friends",
+   "Cool under pressure."
+  ],
+  "use": "Shred for tacos and burgers, cut into wedges, or chop into crunchy salads."
+ },
+ "lotus-root": {
+  "bio": "Pretty holes, great crunch.",
+  "bring": "Vitamin C and copper, with fiber, potassium and B vitamins.",
+  "chance": "Slice me thin and I'll show off my lacy pattern.",
+  "prompt": [
+   "fact",
+   "My holes help me breathe underwater."
+  ],
+  "use": "Peel, slice and soak in water with a little vinegar. Stir-fry, braise, add to soups or fry into chips."
+ },
+ "mung-bean-sprouts": {
+  "bio": "Crunchy, juicy and the finishing touch on noodles.",
+  "bring": "A juicy crunch that makes noodle dishes complete.",
+  "chance": "Add me at the last second and I'll stay crisp.",
+  "prompt": [
+   "date",
+   "A big bowl of noodle soup."
+  ],
+  "use": "Stir-fry briefly or add to soups at the end. Cooking is safest for children, older adults and pregnant people."
+ },
+ "mustard-greens": {
+  "bio": "Spicy leaves with a big personality.",
+  "bring": "Vitamin K and vitamin C, with vitamin A, vitamin E and copper.",
+  "chance": "Cook me down and I'll mellow into something cozy.",
+  "prompt": [
+   "swipe",
+   "...like a little heat."
+  ],
+  "use": "Sauté, braise, add to curries and soups, or pickle. Young leaves are milder raw."
+ },
+ "nopales-cactus-pads": {
+  "bio": "Yes, I'm a cactus. No, I won't hurt you (once cleaned).",
+  "bring": "A little calcium, magnesium and manganese, with a tangy, green flavour.",
+  "chance": "Grill me or chop me into eggs and I'll surprise you.",
+  "prompt": [
+   "fact",
+   "I'm a staple in Mexican cooking."
+  ],
+  "use": "Buy cleaned or carefully scrape off spines. Grill, boil and rinse, or sauté with onion into tacos and eggs."
+ },
+ "okra": {
+  "bio": "Ridged, green and the secret to good gumbo.",
+  "bring": "Vitamin K, vitamin C and manganese, with magnesium and folate.",
+  "chance": "Roast or grill me hot and fast and I'll stay crisp.",
+  "prompt": [
+   "friends",
+   "A little complicated. Totally worth it."
+  ],
+  "use": "Roast or grill whole for crisp results, or slice into stews like gumbo where it thickens the sauce."
+ },
+ "onion": {
+  "bio": "I make everything better. Sorry about the tears.",
+  "bring": "Flavour. I'm the start of almost every good recipe.",
+  "chance": "Cook me low and slow and I'll turn sweet and golden.",
+  "prompt": [
+   "flag",
+   "I have layers. Lots of them."
+  ],
+  "use": "Dice and sauté as a base, caramelise slowly, slice raw into salads, or roast."
+ },
+ "spring-onions": {
+  "bio": "Mild, fresh and great at finishing touches.",
+  "bring": "Vitamin K, plus vitamin C and folate.",
+  "chance": "Sprinkle me on top and the dish looks done.",
+  "prompt": [
+   "friends",
+   "Always there at the end to help out."
+  ],
+  "use": "Slice whites into stir-fries and greens on top of soups, noodles, eggs and salads. Grill whole."
+ },
+ "parsnip": {
+  "bio": "Carrot's paler, sweeter cousin.",
+  "bring": "Fiber, with folate, vitamin C, copper and more.",
+  "chance": "Roast me until caramelised and I'll taste like candy.",
+  "prompt": [
+   "fact",
+   "Frost makes me sweeter."
+  ],
+  "use": "Peel and roast, mash, or add to soups and stews."
+ },
+ "green-peas": {
+  "bio": "Small, sweet and always in the freezer.",
+  "bring": "Vitamin C, with fiber, folate, vitamin K and thiamin.",
+  "chance": "I'm ready in three minutes. Low effort, high reward.",
+  "prompt": [
+   "flag",
+   "Frozen me is just as good as fresh me."
+  ],
+  "use": "Boil or steam briefly, stir into pasta, rice and curries, or blend into soup."
+ },
+ "snow-peas": {
+  "bio": "Flat, crunchy and you can eat the whole pod.",
+  "bring": "Vitamin C, with thiamin and vitamin K.",
+  "chance": "Stir-fry me fast and I'll stay crisp and green.",
+  "prompt": [
+   "friends",
+   "Crunchy and easygoing."
+  ],
+  "use": "Trim and eat raw, or stir-fry for a minute or two."
+ },
+ "green-bell-pepper": {
+  "bio": "Crunchy and a little bitter. The original pepper.",
+  "bring": "Vitamin C, with vitamin B6.",
+  "chance": "Stuff me, slice me, stir-fry me. I'm game.",
+  "prompt": [
+   "fact",
+   "I'm an unripe pepper. Give me time and I change colour."
+  ],
+  "use": "Slice raw for dipping, stir-fry, roast, or stuff and bake."
+ },
+ "red-bell-pepper": {
+  "bio": "Sweet, bright and fully ripened.",
+  "bring": "Vitamin C, plus vitamin A and vitamin B6.",
+  "chance": "Roast me until blistered and I'll be silky and sweet.",
+  "prompt": [
+   "friends",
+   "Sweet and always ready to party."
+  ],
+  "use": "Eat raw with dips, roast, grill, stir-fry or blend into sauces."
+ },
+ "yellow-bell-pepper": {
+  "bio": "Sunny, sweet and full of crunch.",
+  "bring": "Vitamin C, with a little copper.",
+  "chance": "Slice me raw and I'll brighten your lunchbox.",
+  "prompt": [
+   "flag",
+   "I bring good vibes and good colour."
+  ],
+  "use": "Slice raw into salads, roast, grill or add to stir-fries."
+ },
+ "potato": {
+  "bio": "Fries, mash, wedges. I contain multitudes.",
+  "bring": "Vitamin B6, with potassium, vitamin C, copper and manganese.",
+  "chance": "Bake me with my skin on for the best of me.",
+  "prompt": [
+   "friends",
+   "Endlessly versatile. Comfort personified."
+  ],
+  "use": "Bake, boil, mash, roast or steam. Store away from light and skip green or sprouting bits."
+ },
+ "sweet-potato": {
+  "bio": "Orange inside, sweet all the way through.",
+  "bring": "Vitamin A, vitamin C and manganese, with fiber and potassium.",
+  "chance": "Roast me until the edges caramelise.",
+  "prompt": [
+   "date",
+   "A cozy night in with roasted veggies."
+  ],
+  "use": "Bake whole, roast in wedges, mash, or add to curries and stews."
+ },
+ "yam": {
+  "bio": "Starchy, earthy and often confused with sweet potato.",
+  "bring": "Fiber, potassium, vitamin C and vitamin B6, plus carbs for energy.",
+  "chance": "Boil or roast me and I'll fill you up.",
+  "prompt": [
+   "fact",
+   "True yams can grow really big."
+  ],
+  "use": "Peel and always cook. Boil, roast, mash or add to stews. Some people find the raw skin itchy, so wear gloves."
+ },
+ "pumpkin": {
+  "bio": "I'm not just for autumn decorating.",
+  "bring": "Vitamin A, and a lot of it.",
+  "chance": "Roast me, purée me, or put me in a pie.",
+  "prompt": [
+   "friends",
+   "Seasonal superstar."
+  ],
+  "use": "Roast chunks, blend into soups, bake into pies and breads. The seeds roast well too."
+ },
+ "purslane": {
+  "bio": "A succulent you can eat. Lemony and crunchy.",
+  "bring": "Magnesium, copper, manganese and vitamin C.",
+  "chance": "Toss me into a salad and I'll add a lemony snap.",
+  "prompt": [
+   "fact",
+   "Gardeners often pull me as a weed."
+  ],
+  "use": "Use raw in salads or add to soups and stews. Only gather from clean, unsprayed places."
+ },
+ "radicchio": {
+  "bio": "Purple, bitter and very stylish.",
+  "bring": "Folate, with manganese and vitamin E.",
+  "chance": "Grill me with a drizzle of olive oil and I'll mellow out.",
+  "prompt": [
+   "swipe",
+   "...appreciate a bold flavour."
+  ],
+  "use": "Shred into salads, or quarter and grill or roast to tame the bitterness."
+ },
+ "radish": {
+  "bio": "Small, spicy and pretty in pink.",
+  "bring": "Crunch and a peppery bite, plus a little vitamin C.",
+  "chance": "Slice me thin on toast with butter and salt.",
+  "prompt": [
+   "friends",
+   "Fiery but cute."
+  ],
+  "use": "Slice raw into salads and tacos, quick-pickle, or roast for a milder taste."
+ },
+ "daikon-radish": {
+  "bio": "Long, white and mild for a radish.",
+  "bring": "Vitamin C, with a little copper.",
+  "chance": "Simmer me in a broth and I'll soak up all the flavour.",
+  "prompt": [
+   "fact",
+   "I'm a key ingredient in many pickles."
+  ],
+  "use": "Grate raw as a garnish, pickle, simmer in soups and stews, or stir-fry."
+ },
+ "rutabaga": {
+  "bio": "Turnip's bigger, sweeter friend.",
+  "bring": "Vitamin C.",
+  "chance": "Mash me with butter and pepper and see what happens.",
+  "prompt": [
+   "friends",
+   "Underrated and okay with it."
+  ],
+  "use": "Peel, then roast, mash, or add to stews and soups."
+ },
+ "spinach": {
+  "bio": "Strong reputation, soft personality.",
+  "bring": "Vitamin K, vitamin A, folate and vitamin C, plus magnesium and more.",
+  "chance": "Watch me wilt for you in seconds.",
+  "prompt": [
+   "fact",
+   "A big bag of me cooks down to a small bowl."
+  ],
+  "use": "Eat raw in salads, or wilt into pasta, curries, eggs and soups."
+ },
+ "zucchini": {
+  "bio": "Summer's most generous vegetable.",
+  "bring": "A little vitamin C and folate, with lots of versatility.",
+  "chance": "Spiralise me, grill me or bake me into bread.",
+  "prompt": [
+   "fact",
+   "Gardeners often have more of me than they know what to do with."
+  ],
+  "use": "Slice and grill, sauté, roast, spiralise into noodles, or grate into baking."
+ },
+ "acorn-squash": {
+  "bio": "Shaped like an acorn, sweet like dessert.",
+  "bring": "Some folate, and a cozy, nutty sweetness.",
+  "chance": "Halve me, roast me and fill my center with something tasty.",
+  "prompt": [
+   "date",
+   "A crisp autumn evening."
+  ],
+  "use": "Halve, scoop out seeds and roast. Fill with grains, nuts or a little maple."
+ },
+ "butternut-squash": {
+  "bio": "Smooth, sweet and soup season's MVP.",
+  "bring": "Vitamin A, plus folate.",
+  "chance": "Blend me into soup and you'll want seconds.",
+  "prompt": [
+   "friends",
+   "Smooth operator. In soup form."
+  ],
+  "use": "Peel, cube and roast, or simmer and blend into soup. Great in curries and risottos."
+ },
+ "spaghetti-squash": {
+  "bio": "I turn into noodles. It's my party trick.",
+  "bring": "A light, stringy texture that loves sauce.",
+  "chance": "Roast me and scrape me with a fork. Watch the magic happen.",
+  "prompt": [
+   "swipe",
+   "...like a dinner with a twist."
+  ],
+  "use": "Halve, roast cut-side down, then scrape into strands. Top with sauce or cheese."
+ },
+ "tomatillo": {
+  "bio": "I wear a papery jacket and make great salsa.",
+  "bring": "Bright, tart flavour for green sauces.",
+  "chance": "Roast me with chiles and I'll be the best salsa verde.",
+  "prompt": [
+   "fact",
+   "My husk is a natural wrapper. Remove it before eating."
+  ],
+  "use": "Remove husks and rinse off the stickiness. Roast or boil, then blend into salsa verde."
+ },
+ "tomato": {
+  "bio": "Technically a fruit. Practically everyone's favourite vegetable.",
+  "bring": "Juicy flavour with some vitamin C.",
+  "chance": "I'll make your sandwich, sauce and salad better.",
+  "prompt": [
+   "friends",
+   "The life of every pasta party."
+  ],
+  "use": "Slice raw, roast, simmer into sauces, or chop into salsa. Keep at room temperature for best flavour."
+ },
+ "turnip": {
+  "bio": "Peppery when young, sweet when roasted.",
+  "bring": "Vitamin C, with some folate.",
+  "chance": "Roast me with honey and I'll show you my sweet side.",
+  "prompt": [
+   "flag",
+   "Bring my greens too. I'm a two-for-one deal."
+  ],
+  "use": "Roast, mash, add to soups and stews, or slice raw thinly into salads."
+ },
+ "turnip-greens": {
+  "bio": "Turnip's leafy, ambitious top.",
+  "bring": "Vitamin K, vitamin A, vitamin C, folate and copper, with calcium and more.",
+  "chance": "Cook me slowly with onions for a comforting side.",
+  "prompt": [
+   "friends",
+   "Hardworking. Always over-delivers."
+  ],
+  "use": "Wash well, remove stems and braise, sauté or add to soups and beans."
+ },
+ "water-chestnuts": {
+  "bio": "Crunchy even after cooking. It's my thing.",
+  "bring": "Copper, with manganese, potassium and B vitamins.",
+  "chance": "Add me to a stir-fry and I'll stay crisp.",
+  "prompt": [
+   "fact",
+   "I grow underwater, not on a tree."
+  ],
+  "use": "Usually canned. Rinse, slice and add to stir-fries, dumplings and lettuce wraps."
+ },
+ "watercress": {
+  "bio": "Peppery, delicate and a sandwich classic.",
+  "bring": "Vitamin K and vitamin C, with vitamin A.",
+  "chance": "Put me on a sandwich and it instantly feels fancy.",
+  "prompt": [
+   "flag",
+   "A small bunch of me goes a long way."
+  ],
+  "use": "Use raw in salads and sandwiches, or stir into soups at the end."
+ },
+ "jicama": {
+  "bio": "Crunchy, juicy and great with lime and chili.",
+  "bring": "Fiber and vitamin C in a crisp package.",
+  "chance": "Cut me into sticks and I'll be your favourite snack.",
+  "prompt": [
+   "friends",
+   "Refreshing and crisp."
+  ],
+  "use": "Peel and eat raw in sticks, slaws and salads. Try with lime and chili."
+ },
+ "edamame": {
+  "bio": "Pop me out of my pod. It's half the fun.",
+  "bring": "Protein, folate, copper, manganese and omega-3 fats, with fiber, iron and more.",
+  "chance": "Steam me, salt me, and I'll be the snack you can't stop eating.",
+  "prompt": [
+   "flag",
+   "I'm a young soybean, so I'm full of potential."
+  ],
+  "use": "Boil or steam pods for about 5 minutes, sprinkle with salt and squeeze the beans out. Shelled ones go into salads and stir-fries."
+ },
+ "garlic": {
+  "bio": "Small clove, huge presence.",
+  "bring": "Flavour that turns plain into delicious.",
+  "chance": "Roast me whole and I'll turn soft, sweet and spreadable.",
+  "prompt": [
+   "friends",
+   "Strong personality. You'll remember me."
+  ],
+  "use": "Crush, chop or slice into almost any savoury dish. Roast whole heads until soft and spread on bread."
+ },
+ "ginger-root": {
+  "bio": "Warm, zingy and good in sweet or savoury.",
+  "bring": "Warmth, zing and a fresh bite in tiny amounts.",
+  "chance": "Grate me into a stir-fry, soup or tea and feel the glow.",
+  "prompt": [
+   "fact",
+   "I'm a root-like stem called a rhizome."
+  ],
+  "use": "Peel with a spoon edge, then grate, slice or mince into stir-fries, curries, soups, baking and hot drinks."
+ },
+ "shallots": {
+  "bio": "Onion's refined, slightly sweet cousin.",
+  "bring": "Gentle, sweet onion flavour for dressings and sauces.",
+  "chance": "Mince me into a vinaigrette and it'll taste restaurant-level.",
+  "prompt": [
+   "flag",
+   "I'm milder than an onion, so I play nicely raw."
+  ],
+  "use": "Mince into dressings and sauces, slice and fry until crisp, or roast whole."
+ },
+ "jalape-o": {
+  "bio": "A little heat goes a long way.",
+  "bring": "Spice, brightness and a fresh green kick.",
+  "chance": "Remove my seeds if you want me to be gentler.",
+  "prompt": [
+   "swipe",
+   "...enjoy a bit of spice in your life."
+  ],
+  "use": "Slice into salsas, tacos and eggs, pickle, or roast. Wash your hands after cutting and keep them away from your eyes."
+ },
+ "lemongrass": {
+  "bio": "Citrusy, fragrant and great in soups.",
+  "bring": "A bright lemon fragrance without any lemons.",
+  "chance": "Bruise my stalk and simmer me in a broth.",
+  "prompt": [
+   "fact",
+   "Only my lower, tender part is usually eaten chopped."
+  ],
+  "use": "Peel tough outer layers, bruise or finely chop the lower stalk. Simmer in soups, curries and teas; remove woody pieces before serving."
+ },
+ "chives": {
+  "bio": "Thin, green and the finishing touch.",
+  "bring": "A mild onion flavour without the chopping tears.",
+  "chance": "Snip me over eggs or potatoes and I'll make them look gourmet.",
+  "prompt": [
+   "friends",
+   "Fresh and always on top of things."
+  ],
+  "use": "Snip with scissors over eggs, potatoes, soups and dips. Add at the end."
+ },
+ "cilantro-coriander-leaves": {
+  "bio": "You either love me or you think I taste like soap.",
+  "bring": "Fresh flavour and a little vitamin K.",
+  "chance": "Sprinkle me over tacos and curry for a fresh finish.",
+  "prompt": [
+   "fact",
+   "My seeds are the spice called coriander."
+  ],
+  "use": "Chop leaves and tender stems over curries, tacos, salsas and noodles. Add at the end."
+ },
+ "parsley": {
+  "bio": "More than a garnish. I promise.",
+  "bring": "Vitamin K, even in a small handful.",
+  "chance": "Chop me into a salad and I'll be the star, not the decoration.",
+  "prompt": [
+   "flag",
+   "I freshen up every dish (and your breath)."
+  ],
+  "use": "Chop into tabbouleh, sauces, soups and salads, or blend into green sauces."
+ },
+ "basil": {
+  "bio": "Sweet, fragrant and pesto's main character.",
+  "bring": "Big summer flavour and a little vitamin K.",
+  "chance": "Tear me over a tomato and you'll get summer on a plate.",
+  "prompt": [
+   "date",
+   "A picnic with tomatoes and fresh bread."
+  ],
+  "use": "Tear fresh leaves over pasta, pizza and salads, or blend into pesto. Add at the end so I stay bright."
+ },
+ "dill": {
+  "bio": "Feathery, fresh and pickle-approved.",
+  "bring": "A fresh, grassy flavour that loves fish, eggs and yogurt.",
+  "chance": "Stir me into yogurt and I'll be your new favourite dip.",
+  "prompt": [
+   "fact",
+   "I'm the main flavour in dill pickles."
+  ],
+  "use": "Chop into yogurt dips, potato salads, soups, eggs and fish dishes."
+ },
+ "spearmint": {
+  "bio": "Cool, sweet and refreshing.",
+  "bring": "Freshness that cools down spicy food.",
+  "chance": "Add me to a fruit salad and things will get refreshing.",
+  "prompt": [
+   "friends",
+   "Cool. Literally refreshing."
+  ],
+  "use": "Use fresh leaves in salads, yogurt sauces, drinks and desserts."
+ },
+ "peppermint": {
+  "bio": "Mint, but bolder.",
+  "bring": "A powerful, cool flavour in just a few leaves.",
+  "chance": "Steep me in hot water for a calming tea.",
+  "prompt": [
+   "flag",
+   "A little of me goes a very long way."
+  ],
+  "use": "Steep in hot water for tea, chop into fruit or desserts, or use as a garnish."
+ },
+ "thyme": {
+  "bio": "Tiny leaves, long-lasting friendship.",
+  "bring": "Earthy, savory flavour that survives long cooking.",
+  "chance": "Toss a few of my sprigs into a roast and let me work my magic.",
+  "prompt": [
+   "fact",
+   "My leaves are tiny, but my flavour isn't."
+  ],
+  "use": "Strip leaves from stems or add whole sprigs to roasts, soups, stews and sauces."
+ },
+ "rosemary": {
+  "bio": "Piney, bold and great with potatoes.",
+  "bring": "Strong, woodsy flavour that loves roasting.",
+  "chance": "Roast me with potatoes and the whole kitchen will smell amazing.",
+  "prompt": [
+   "friends",
+   "Bold and a little bit outdoorsy."
+  ],
+  "use": "Chop finely or add whole sprigs to roast vegetables, meats and breads."
+ },
+ "wasabi-root": {
+  "bio": "Fresh, fiery and very rare.",
+  "bring": "A clean, sinus-clearing heat.",
+  "chance": "Grate me fresh and you'll taste the difference.",
+  "prompt": [
+   "fact",
+   "A lot of 'wasabi' is actually horseradish in disguise."
+  ],
+  "use": "Grate the fresh root finely just before serving with sushi, noodles or grilled foods."
+ },
+ "white-button-mushrooms": {
+  "bio": "Mild, easy-going and in every supermarket.",
+  "bring": "Copper, selenium, riboflavin, niacin, pantothenic acid and biotin.",
+  "chance": "Sauté me in butter until golden and I'll be your new best side.",
+  "prompt": [
+   "flag",
+   "I'm reliable and go with almost anything."
+  ],
+  "use": "Wipe clean, then slice and sauté, roast or add to pasta, eggs and pizza. Eat raw in salads too."
+ },
+ "white-mushrooms-uv-exposed": {
+  "bio": "I spent some time in the light, and it shows.",
+  "bring": "Vitamin D, copper, riboflavin and pantothenic acid, with selenium and niacin.",
+  "chance": "Cook me like any mushroom and enjoy the bonus.",
+  "prompt": [
+   "fact",
+   "Light exposure helps me make vitamin D, like you in the sun."
+  ],
+  "use": "Use like white mushrooms: sauté, roast, or add to pasta and stir-fries. Check the label for 'UV-exposed'."
+ },
+ "cremini-mushrooms": {
+  "bio": "Like button mushrooms, just a little more mature.",
+  "bring": "Copper, selenium, riboflavin, niacin and pantothenic acid.",
+  "chance": "Roast me and I'll bring the savoury depth to your dish.",
+  "prompt": [
+   "fact",
+   "I'm a younger version of a portabella."
+  ],
+  "use": "Slice and sauté, roast, add to pasta sauces, risottos and stews."
+ },
+ "portabella-mushrooms": {
+  "bio": "Big, meaty and great on the grill.",
+  "bring": "Selenium, riboflavin, niacin and biotin, with copper and pantothenic acid.",
+  "chance": "Grill me whole and I'll fill your bun.",
+  "prompt": [
+   "friends",
+   "Big presence. Very grounded."
+  ],
+  "use": "Remove stems, grill or roast whole as a burger, or slice into pasta and fajitas."
+ },
+ "shiitake-mushrooms": {
+  "bio": "Rich, savoury and full of umami.",
+  "bring": "Pantothenic acid, with fiber, riboflavin, niacin and biotin.",
+  "chance": "Toss me into a stir-fry and taste the depth.",
+  "prompt": [
+   "fact",
+   "Dried shiitake make a great broth."
+  ],
+  "use": "Remove tough stems. Sauté, stir-fry, add to soups and noodles. Cook them well."
+ },
+ "oyster-mushrooms": {
+  "bio": "Delicate, frilly and great when crispy.",
+  "bring": "Niacin and pantothenic acid, with copper, riboflavin and folate.",
+  "chance": "Fry me until crisp and I'll surprise you.",
+  "prompt": [
+   "flag",
+   "I cook in minutes."
+  ],
+  "use": "Tear into pieces and pan-fry until crispy, or add to stir-fries, soups and tacos."
+ },
+ "maitake-mushrooms": {
+  "bio": "Frilly, earthy and lovely when roasted.",
+  "bring": "Copper, niacin and biotin, plus riboflavin.",
+  "chance": "Roast me until crispy at the edges and I'll be your favourite.",
+  "prompt": [
+   "fact",
+   "My name is often translated as 'dancing mushroom'."
+  ],
+  "use": "Tear into clusters and roast or pan-fry until crisp. Add to soups and rice dishes."
+ },
+ "enoki-mushrooms": {
+  "bio": "Long, thin and great in hot pot.",
+  "bring": "Niacin, pantothenic acid and biotin, with riboflavin and folate.",
+  "chance": "Drop me into noodle soup and I'll cook in a minute.",
+  "prompt": [
+   "friends",
+   "Tall and slender. Very social at hot pot."
+  ],
+  "use": "Trim the base, separate strands and cook in soups, hot pots and stir-fries. Always cook them."
+ },
+ "chanterelle-mushrooms": {
+  "bio": "Golden, fruity and forest-famous.",
+  "bring": "Vitamin D, copper and niacin, with iron, fiber and more.",
+  "chance": "Sauté me with butter and thyme for a fancy weekend breakfast.",
+  "prompt": [
+   "swipe",
+   "...love a walk in the woods (with an expert guide)."
+  ],
+  "use": "Buy from a trusted source; never eat wild mushrooms you can't identify for sure. Brush clean and sauté."
+ },
+ "morel-mushrooms": {
+  "bio": "Honeycomb looks, springtime celebrity.",
+  "bring": "Iron, copper, manganese and vitamin D, with zinc and more.",
+  "chance": "Cook me well with butter and I'll be worth the wait.",
+  "prompt": [
+   "flag",
+   "I only show up for a few weeks each spring."
+  ],
+  "use": "Always cook well; never eat raw. Buy from a trusted source, as look-alikes are dangerous. Rinse, halve and sauté."
+ },
+ "laver-nori": {
+  "bio": "Crispy sheets, ocean flavour.",
+  "bring": "Vitamin A, vitamin C, folate, riboflavin, copper and manganese.",
+  "chance": "Wrap me around rice and I'll make it sushi.",
+  "prompt": [
+   "fact",
+   "I'm made by pressing and drying seaweed into thin sheets."
+  ],
+  "use": "Wrap sushi and rice balls, crumble over rice, noodles and soups, or snack on toasted sheets."
+ },
+ "kelp": {
+  "bio": "I live in underwater forests.",
+  "bring": "Folate, magnesium and vitamin K, with calcium and iron.",
+  "chance": "Simmer me in water and I'll give you a great broth.",
+  "prompt": [
+   "flag",
+   "A little goes a long way. I'm very rich in iodine."
+  ],
+  "use": "Use small amounts to make broths, or add to soups and salads. Very high in iodine, so keep portions small."
+ },
+ "wakame": {
+  "bio": "Silky seaweed and miso soup's best friend.",
+  "bring": "Magnesium, copper, manganese and folate, with iron and more.",
+  "chance": "Soak me for five minutes and I'll grow right before your eyes.",
+  "prompt": [
+   "fact",
+   "Dried me expands a lot in water."
+  ],
+  "use": "Soak dried wakame briefly, then add to miso soup or toss into salads with sesame and rice vinegar."
+ },
+ "spirulina": {
+  "bio": "Very green, very small, very serious about it.",
+  "bring": "Copper, with riboflavin, in a single teaspoon.",
+  "chance": "Blend me into a smoothie and turn it bright green.",
+  "prompt": [
+   "fact",
+   "I'm actually a blue-green algae, not a plant."
+  ],
+  "use": "Stir a small spoonful into smoothies, yogurt or juice. Buy from a trusted brand."
+ },
+ "acerola-cherry": {
+  "bio": "Small, tart and absolutely loaded.",
+  "bring": "Vitamin C. An astonishing amount of it, plus some copper.",
+  "chance": "Blend me into a smoothie for a sharp, tangy kick.",
+  "prompt": [
+   "fact",
+   "Just a handful of me beats an orange for vitamin C, by a lot."
+  ],
+  "use": "Eat fresh, blend into juices and smoothies, or use frozen pulp. Remove the seeds."
+ },
+ "apple": {
+  "bio": "Crisp, classic and keeping doctors busy elsewhere.",
+  "bring": "Fiber, plus that satisfying crunch.",
+  "chance": "Slice me with peanut butter and I'll be your favourite snack.",
+  "prompt": [
+   "flag",
+   "I fit in any lunchbox."
+  ],
+  "use": "Eat raw with the skin on, slice into salads, or bake into crumbles and pies."
+ },
+ "apricot": {
+  "bio": "Small, golden and soft as velvet.",
+  "bring": "Vitamin A, wrapped in a sweet little package.",
+  "chance": "Halve me, grill me, and drizzle me with yogurt.",
+  "prompt": [
+   "friends",
+   "Sweet and sunny."
+  ],
+  "use": "Eat fresh, slice into salads, grill, or bake into tarts. Don't eat the kernel inside the stone."
+ },
+ "avocado": {
+  "bio": "Creamy, green and a toast's best friend.",
+  "bring": "Fiber, folate, copper and pantothenic acid in a creamy package.",
+  "chance": "Mash me with lime and salt and you'll have the best dip.",
+  "prompt": [
+   "flag",
+   "Press gently: if I yield a little, I'm ready for you."
+  ],
+  "use": "Halve, remove the stone and scoop. Mash on toast, slice into salads, or blend into guacamole."
+ },
+ "banana": {
+  "bio": "Comes in my own wrapper. Very convenient.",
+  "bring": "Vitamin B6, vitamin C, manganese and copper, with carbs for energy.",
+  "chance": "Freeze me and blend me into the smoothest ice cream.",
+  "prompt": [
+   "fact",
+   "I'm technically a berry."
+  ],
+  "use": "Eat as is, slice onto cereal, blend into smoothies, or mash into baking when spotty."
+ },
+ "blackberries": {
+  "bio": "Juicy, dark and a little wild.",
+  "bring": "Vitamin C, vitamin K, fiber, manganese and copper.",
+  "chance": "Toss me on yogurt and I'll make breakfast feel special.",
+  "prompt": [
+   "date",
+   "Berry picking on a summer afternoon."
+  ],
+  "use": "Rinse just before eating. Eat fresh, top yogurt and cereal, or bake into crumbles."
+ },
+ "blueberries": {
+  "bio": "Small, blue and always popping up in muffins.",
+  "bring": "Vitamin K and manganese, with fiber and vitamin C.",
+  "chance": "Throw me into pancakes and I'll make them special.",
+  "prompt": [
+   "flag",
+   "Frozen me works just as well."
+  ],
+  "use": "Eat fresh or frozen, add to oats, yogurt, pancakes and muffins."
+ },
+ "starfruit": {
+  "bio": "Slice me and you'll see why I'm called this.",
+  "bring": "Vitamin C and copper, with fiber.",
+  "chance": "Cut me into stars and I'll be the prettiest thing on the plate.",
+  "prompt": [
+   "flag",
+   "I'm crisp, juicy and naturally decorative."
+  ],
+  "use": "Slice crosswise into stars for salads and snacks. People with kidney problems should avoid starfruit."
+ },
+ "cherimoya": {
+  "bio": "Creamy, sweet and nicknamed the 'custard apple'.",
+  "bring": "Vitamin B6, with fiber, vitamin C and more.",
+  "chance": "Chill me, halve me and eat me with a spoon.",
+  "prompt": [
+   "fact",
+   "My flesh tastes like a mix of banana, pineapple and strawberry."
+  ],
+  "use": "Halve and scoop the flesh with a spoon. Don't eat the seeds or skin."
+ },
+ "sweet-cherries": {
+  "bio": "Sweet, juicy and a summer favourite.",
+  "bring": "Fiber, vitamin C and a little copper.",
+  "chance": "Pit me and add me to anything. I'll make it better.",
+  "prompt": [
+   "swipe",
+   "...like summer snacks."
+  ],
+  "use": "Eat fresh, pit for salads and desserts, or bake into pies. Don't eat the pits."
+ },
+ "sour-cherries": {
+  "bio": "Tart, bright and pie-ready.",
+  "bring": "Vitamin C and a little copper.",
+  "chance": "Bake me into a pie and I'll be legendary.",
+  "prompt": [
+   "friends",
+   "A bit sour at first, then you get me."
+  ],
+  "use": "Usually cooked: pies, compotes, jams and sauces. Remove pits."
+ },
+ "clementine": {
+  "bio": "Easy to peel, easy to love.",
+  "bring": "Vitamin C, with some thiamin.",
+  "chance": "Pop me in your bag. I'm the easiest snack ever.",
+  "prompt": [
+   "flag",
+   "I come in neat segments for sharing."
+  ],
+  "use": "Peel and eat, add segments to salads, or zest into baking."
+ },
+ "cranberries": {
+  "bio": "Tart, bright red and holiday-famous.",
+  "bring": "Vitamin C, with fiber, manganese and vitamin E.",
+  "chance": "Simmer me into a sauce and I'll pop for you.",
+  "prompt": [
+   "fact",
+   "Many of us grow in bogs that get flooded at harvest, so we float."
+  ],
+  "use": "Simmer into sauces, bake into muffins, or blend into smoothies. Very tart raw."
+ },
+ "blackcurrants": {
+  "bio": "Small, tangy and seriously punchy.",
+  "bring": "Vitamin C, with iron, copper and manganese.",
+  "chance": "Make me into a jam and you'll be hooked.",
+  "prompt": [
+   "friends",
+   "Intense. In a good way."
+  ],
+  "use": "Cook into jams, compotes and sauces, add to crumbles, or blend into drinks."
+ },
+ "durian": {
+  "bio": "Famous for my smell. Loved for my taste.",
+  "bring": "Vitamin C, thiamin, riboflavin, vitamin B6 and copper, with fiber.",
+  "chance": "Get past my aroma and you'll find a creamy, custardy treat.",
+  "prompt": [
+   "swipe",
+   "...don't judge by first impressions."
+  ],
+  "use": "Open along the seams and eat the creamy flesh around the seeds. Many places don't allow it on public transport."
+ },
+ "elderberries": {
+  "bio": "Dark, tiny and best when cooked.",
+  "bring": "Fiber and vitamin C, with iron and vitamin B6.",
+  "chance": "Simmer me into a syrup and I'll be the hit of the season.",
+  "prompt": [
+   "flag",
+   "I tell you upfront: cook me first."
+  ],
+  "use": "Always cook ripe berries; raw berries, stems and leaves can make you sick. Simmer into syrups, jams and pies."
+ },
+ "feijoa": {
+  "bio": "Green, fragrant and secretly tropical.",
+  "bring": "Fiber and vitamin C.",
+  "chance": "Halve me and scoop me out with a spoon.",
+  "prompt": [
+   "fact",
+   "I'm also called pineapple guava."
+  ],
+  "use": "Halve and scoop out the flesh, or slice into smoothies, chutneys and baking."
+ },
+ "figs": {
+  "bio": "Soft, jammy and pretty inside.",
+  "bring": "Fiber and a little copper.",
+  "chance": "Pair me with yogurt and honey and you'll understand.",
+  "prompt": [
+   "date",
+   "A slow breakfast in the sun."
+  ],
+  "use": "Eat fresh, halve onto toast and salads, or roast with a little honey."
+ },
+ "gooseberries": {
+  "bio": "Tart, translucent and full of surprises.",
+  "bring": "Vitamin C and fiber, plus a little copper.",
+  "chance": "Cook me with a bit of sugar and I'll become something great.",
+  "prompt": [
+   "friends",
+   "Sharp. Some say I'm an acquired taste."
+  ],
+  "use": "Top and tail, then cook into crumbles, jams and sauces. Ripe sweet varieties can be eaten raw."
+ },
+ "grapefruit": {
+  "bio": "Tangy, juicy and a little bitter. Character.",
+  "bring": "Vitamin C.",
+  "chance": "Halve me, sprinkle me with a bit of sugar and grab a spoon.",
+  "prompt": [
+   "flag",
+   "I'm honest: I can interfere with some medicines, so check with your doctor."
+  ],
+  "use": "Halve and scoop segments, peel into salads, or juice. Grapefruit affects some medicines; ask a pharmacist."
+ },
+ "grapes": {
+  "bio": "Grab-and-go, one at a time.",
+  "bring": "A little copper and vitamin K, and endless snacking.",
+  "chance": "Freeze me and I'll become bite-sized sorbet.",
+  "prompt": [
+   "fact",
+   "I come in green, red and black."
+  ],
+  "use": "Wash and eat, freeze for a cold snack, or halve into salads. Cut in quarters for small children."
+ },
+ "guava": {
+  "bio": "Fragrant, pink inside and a tropical favourite.",
+  "bring": "Vitamin C (loads), fiber and copper.",
+  "chance": "Slice me with a pinch of chili and salt.",
+  "prompt": [
+   "flag",
+   "You can eat my skin and my seeds."
+  ],
+  "use": "Eat whole, slice into salads, blend into juice, or cook into paste and jams."
+ },
+ "jackfruit": {
+  "bio": "I'm huge, and I can pretend to be pulled pork.",
+  "bring": "Vitamin C and vitamin B6, with potassium and copper.",
+  "chance": "Eat me ripe for sweetness, or cook me young for savoury dishes.",
+  "prompt": [
+   "fact",
+   "I'm the largest tree-borne fruit in the world."
+  ],
+  "use": "Eat ripe pods fresh. Young, green jackfruit (usually canned) is cooked in curries and savoury dishes."
+ },
+ "jujube": {
+  "bio": "Crisp like an apple, sweet like a date.",
+  "bring": "Vitamin C, with copper.",
+  "chance": "Snack on me fresh or dried.",
+  "prompt": [
+   "friends",
+   "Unexpectedly crunchy."
+  ],
+  "use": "Eat fresh, dried, or simmered into teas and soups. Remove the stone."
+ },
+ "kiwi-green": {
+  "bio": "Fuzzy outside, bright green inside.",
+  "bring": "Vitamin C, vitamin K and copper, with fiber and vitamin E.",
+  "chance": "Halve me and eat me with a spoon.",
+  "prompt": [
+   "flag",
+   "My skin is edible. Really."
+  ],
+  "use": "Halve and scoop, or peel and slice into fruit salads and yogurt."
+ },
+ "kiwi-gold": {
+  "bio": "Smooth-skinned, sweet and golden.",
+  "bring": "Vitamin C and copper, with folate and vitamin E.",
+  "chance": "Slice me onto your yogurt for a tropical vibe.",
+  "prompt": [
+   "friends",
+   "Sweeter than my green sibling (don't tell them)."
+  ],
+  "use": "Halve and scoop, or slice. The thin skin can be eaten."
+ },
+ "kumquat": {
+  "bio": "Tiny citrus you eat whole, peel and all.",
+  "bring": "Vitamin C and fiber, plus a little copper.",
+  "chance": "Pop me whole. Sweet peel, tart inside. Surprise!",
+  "prompt": [
+   "fact",
+   "My skin is the sweet part."
+  ],
+  "use": "Eat whole (spit out seeds), slice into salads, or candy and make marmalade."
+ },
+ "lemon": {
+  "bio": "Sour? I prefer 'zesty'.",
+  "bring": "Vitamin C, plus fiber when you eat the flesh.",
+  "chance": "Squeeze me over anything and watch it come alive.",
+  "prompt": [
+   "flag",
+   "I make everyone around me better."
+  ],
+  "use": "Squeeze over fish, salads and vegetables, zest into baking, or slice into water."
+ },
+ "lime": {
+  "bio": "Small, green and great with everything.",
+  "bring": "Vitamin C, with fiber and copper.",
+  "chance": "Squeeze me on tacos and you'll never go back.",
+  "prompt": [
+   "friends",
+   "Zesty and always up for a party."
+  ],
+  "use": "Squeeze over tacos, curries and salads, zest into dressings, or add to drinks."
+ },
+ "lychee": {
+  "bio": "Bumpy shell, sweet floral heart.",
+  "bring": "Vitamin C and copper.",
+  "chance": "Peel me and you'll find something sweet and juicy.",
+  "prompt": [
+   "fact",
+   "My shell peels off like a little jacket."
+  ],
+  "use": "Peel and eat, removing the seed. Add to fruit salads and desserts."
+ },
+ "longan": {
+  "bio": "Lychee's smaller, mellower cousin.",
+  "bring": "Vitamin C and copper, with riboflavin.",
+  "chance": "Peel me and snack away.",
+  "prompt": [
+   "fact",
+   "My name is often translated as 'dragon eye'."
+  ],
+  "use": "Peel, eat the flesh and discard the seed. Also available dried."
+ },
+ "mango": {
+  "bio": "Sweet, juicy and a bit messy. Worth it.",
+  "bring": "Vitamin C, with folate and copper.",
+  "chance": "Cut me in a hedgehog pattern and I'll be your favourite dessert.",
+  "prompt": [
+   "date",
+   "A sunny afternoon with sticky fingers."
+  ],
+  "use": "Slice the cheeks off the stone, score and scoop, or blend into smoothies and lassi."
+ },
+ "cantaloupe": {
+  "bio": "Sweet, orange and the star of fruit salad.",
+  "bring": "Vitamin A, with vitamin C and copper.",
+  "chance": "Chill me and I'll be the best summer snack.",
+  "prompt": [
+   "flag",
+   "I smell sweet when I'm ripe."
+  ],
+  "use": "Wash the rind before cutting, scoop out seeds and slice. Keep cut melon in the fridge."
+ },
+ "honeydew-melon": {
+  "bio": "Smooth, pale green and refreshingly sweet.",
+  "bring": "Vitamin C.",
+  "chance": "Cube me and chill me for a perfect summer snack.",
+  "prompt": [
+   "friends",
+   "Calm and refreshing."
+  ],
+  "use": "Wash the rind, halve, seed and slice. Refrigerate once cut."
+ },
+ "mulberries": {
+  "bio": "Like a blackberry, but from a tree.",
+  "bring": "Vitamin C, with iron and riboflavin.",
+  "chance": "Eat me fresh off the branch (if you can find me).",
+  "prompt": [
+   "fact",
+   "Silkworms love my leaves."
+  ],
+  "use": "Eat fresh, add to yogurt and baking, or dry. They stain, so be careful with clothes."
+ },
+ "nectarine": {
+  "bio": "A smooth-skinned peach. No fuzz.",
+  "bring": "Juicy sweetness with a little copper.",
+  "chance": "Grill me and you'll have dessert in minutes.",
+  "prompt": [
+   "flag",
+   "I'm ripe when I'm fragrant."
+  ],
+  "use": "Eat fresh, slice into salads, grill, or bake into crumbles."
+ },
+ "orange": {
+  "bio": "Juicy, sunny and very easy to share.",
+  "bring": "Vitamin C, with fiber.",
+  "chance": "Peel me into segments and share me with friends.",
+  "prompt": [
+   "friends",
+   "A classic. Always reliable."
+  ],
+  "use": "Peel and eat, segment into salads, juice, or zest into baking."
+ },
+ "papaya": {
+  "bio": "Soft, sunny and tropical.",
+  "bring": "Vitamin C, plus folate.",
+  "chance": "Squeeze some lime over me and enjoy with a spoon.",
+  "prompt": [
+   "fact",
+   "My black seeds are peppery."
+  ],
+  "use": "Halve, scoop out seeds and eat with a spoon, or blend into smoothies. Green papaya is shredded into salads."
+ },
+ "passion-fruit": {
+  "bio": "Wrinkly outside, tropical party inside.",
+  "bring": "Fiber and vitamin C, with iron, potassium and more.",
+  "chance": "Cut me in half and spoon me over yogurt.",
+  "prompt": [
+   "flag",
+   "I'm ripe when I'm wrinkly."
+  ],
+  "use": "Halve and scoop out the pulp and seeds. Spoon over yogurt, desserts or into drinks."
+ },
+ "peach": {
+  "bio": "Fuzzy, juicy and summer in fruit form.",
+  "bring": "Sweetness, juiciness and a little copper.",
+  "chance": "Bake me into a cobbler and I'll be unforgettable.",
+  "prompt": [
+   "date",
+   "A summer picnic in the park."
+  ],
+  "use": "Eat fresh, slice into salads and yogurt, grill, or bake into cobblers. Don't eat the stone."
+ },
+ "pear": {
+  "bio": "Sweet, juicy and at my best on a specific day.",
+  "bring": "Fiber and a little copper.",
+  "chance": "Poach me in spiced juice and I'll feel fancy.",
+  "prompt": [
+   "fact",
+   "I ripen from the inside out. Check near my stem."
+  ],
+  "use": "Eat fresh, slice into salads with cheese, or poach and bake."
+ },
+ "asian-pear": {
+  "bio": "Crunchy like an apple, juicy like a pear.",
+  "bring": "Fiber and loads of crunch.",
+  "chance": "Slice me raw and I'll be the most refreshing snack.",
+  "prompt": [
+   "friends",
+   "Crisp and refreshing."
+  ],
+  "use": "Eat raw, sliced into salads, or grate into marinades."
+ },
+ "persimmon": {
+  "bio": "Bright orange and sweet as honey.",
+  "bring": "Manganese, with fiber, vitamin A, vitamin C and copper.",
+  "chance": "Wait for me to ripen and I'll be worth it.",
+  "prompt": [
+   "flag",
+   "There are crunchy and soft types. Both are great."
+  ],
+  "use": "Eat crisp types sliced like an apple; let soft types ripen until jelly-soft, then scoop."
+ },
+ "pineapple": {
+  "bio": "Spiky crown, sweet personality.",
+  "bring": "Vitamin C and manganese, plus copper.",
+  "chance": "Grill me and I'll caramelise into something amazing.",
+  "prompt": [
+   "fact",
+   "I take about two years to grow."
+  ],
+  "use": "Twist off the crown, cut off skin and core, then slice. Grill, add to salads, salsas and smoothies."
+ },
+ "plantain": {
+  "bio": "Like a banana, but for cooking.",
+  "bring": "Vitamin C, with carbs, fiber, potassium and more.",
+  "chance": "Fry me ripe and I'll be sweet and golden.",
+  "prompt": [
+   "swipe",
+   "...like a fruit that thinks it's a vegetable."
+  ],
+  "use": "Always cook. Fry, bake or boil green ones for savoury dishes, and ripe black-skinned ones for sweet ones."
+ },
+ "plum": {
+  "bio": "Juicy, tart skin, sweet inside.",
+  "bring": "Sweet, tart flavour and a lot of juice.",
+  "chance": "Roast me with a little cinnamon and I'll become dessert.",
+  "prompt": [
+   "fact",
+   "Dried, I become a prune."
+  ],
+  "use": "Eat fresh, slice onto yogurt, bake into tarts, or roast."
+ },
+ "pomegranate": {
+  "bio": "Jewels inside. Worth the work.",
+  "bring": "Fiber and copper, with vitamin C, folate and vitamin K.",
+  "chance": "Sprinkle my seeds on anything and it'll look amazing.",
+  "prompt": [
+   "flag",
+   "My seeds are crunchy and juicy at the same time."
+  ],
+  "use": "Score, break apart in a bowl of water and the seeds sink. Sprinkle on salads, yogurt and grains."
+ },
+ "prickly-pear": {
+  "bio": "Spiky skin, bright magenta heart.",
+  "bring": "Vitamin C and magnesium, with fiber and copper.",
+  "chance": "Peel me carefully and you'll find something sweet.",
+  "prompt": [
+   "flag",
+   "I warn you about my spines."
+  ],
+  "use": "Handle with tongs or gloves. Cut off ends, slit the skin and peel. Eat raw or blend and strain."
+ },
+ "pomelo": {
+  "bio": "The giant of the citrus world.",
+  "bring": "Vitamin C.",
+  "chance": "Peel my thick skin and you'll find big, juicy segments.",
+  "prompt": [
+   "fact",
+   "I'm one of the parents of the grapefruit."
+  ],
+  "use": "Peel the thick skin and pith, then eat segments or toss into salads. Like grapefruit, it can affect some medicines."
+ },
+ "quince": {
+  "bio": "Hard, fragrant and transforms when cooked.",
+  "bring": "Vitamin C and copper.",
+  "chance": "Cook me slowly and I'll turn from yellow to rosy pink.",
+  "prompt": [
+   "friends",
+   "Tough at first. Sweet once you get to know me."
+  ],
+  "use": "Too hard to eat raw. Poach, bake or cook into jam and paste."
+ },
+ "raspberries": {
+  "bio": "Delicate, sweet-tart and hollow in the middle.",
+  "bring": "Fiber, vitamin C and manganese, plus biotin.",
+  "chance": "Top your pancakes with me and they'll look fancy.",
+  "prompt": [
+   "flag",
+   "I'm a pretty light snack."
+  ],
+  "use": "Rinse gently and eat fresh, or add to yogurt, oats and baking. Frozen ones are great for smoothies."
+ },
+ "rhubarb": {
+  "bio": "I'm a vegetable that acts like a fruit.",
+  "bring": "Vitamin K, plus vitamin C, folate and riboflavin.",
+  "chance": "Bake me into a crumble and I'll steal the show.",
+  "prompt": [
+   "flag",
+   "Honesty: only eat my stalks, never my leaves."
+  ],
+  "use": "Only eat the stalks; the leaves are toxic. Cook with sugar into crumbles, compotes and pies."
+ },
+ "sapodilla": {
+  "bio": "Brown and fuzzy, with a sweet, malty taste.",
+  "bring": "Fiber and vitamin C, with copper.",
+  "chance": "Wait until I'm soft, then scoop me with a spoon.",
+  "prompt": [
+   "fact",
+   "My tree's sap was once used for chewing gum."
+  ],
+  "use": "Wait until soft, halve and scoop the flesh. Remove the seeds."
+ },
+ "mamey-sapote": {
+  "bio": "Rough outside, creamy, salmon-pink inside.",
+  "bring": "Fiber, vitamin C, vitamin B6 and copper, with more.",
+  "chance": "Blend me into a milkshake and you'll get it.",
+  "prompt": [
+   "friends",
+   "Smooth, sweet and a little bit fancy."
+  ],
+  "use": "Halve when soft, remove the big seed and scoop. Blend into shakes or eat chilled."
+ },
+ "soursop": {
+  "bio": "Spiky, green and tastes like candy.",
+  "bring": "Vitamin C, with fiber and copper.",
+  "chance": "Blend my pulp into a smoothie and see what happens.",
+  "prompt": [
+   "swipe",
+   "...like tropical surprises."
+  ],
+  "use": "Cut open, scoop the white flesh and remove all seeds. Blend into juices and smoothies."
+ },
+ "strawberries": {
+  "bio": "Sweet, red and the life of the dessert party.",
+  "bring": "Vitamin C and manganese, with fiber.",
+  "chance": "Dip me in yogurt and I'll be the best snack.",
+  "prompt": [
+   "flag",
+   "My seeds are on the outside. No secrets here."
+  ],
+  "use": "Rinse just before eating. Eat fresh, slice onto cereal, or blend into smoothies."
+ },
+ "tamarind": {
+  "bio": "Sweet, sour and sticky.",
+  "bring": "Carbs, fiber, iron, magnesium and thiamin, with more.",
+  "chance": "Mix me into a sauce and I'll bring the tang.",
+  "prompt": [
+   "fact",
+   "I grow in pods on a tree."
+  ],
+  "use": "Usually used as paste or pulp. Add to curries, chutneys, sauces and drinks."
+ },
+ "tangerine": {
+  "bio": "Easy to peel, easy to love.",
+  "bring": "Vitamin C.",
+  "chance": "Peel me and enjoy me one segment at a time.",
+  "prompt": [
+   "friends",
+   "Sweet and easy to get along with."
+  ],
+  "use": "Peel and eat, toss into salads, or zest into baking."
+ },
+ "watermelon": {
+  "bio": "Juicy, refreshing and the star of summer.",
+  "bring": "Hydration and a little vitamin C.",
+  "chance": "Slice me cold and I'll make your summer.",
+  "prompt": [
+   "date",
+   "A summer picnic. I'll bring myself."
+  ],
+  "use": "Wash the rind, slice and chill. Cube into salads or blend into drinks."
+ },
+ "medjool-dates": {
+  "bio": "Sticky, sweet and nature's caramel.",
+  "bring": "Carbs for energy and a little copper.",
+  "chance": "Stuff me with nuts and I'll be the snack of the day.",
+  "prompt": [
+   "flag",
+   "I'm naturally sweet. No sugar needed."
+  ],
+  "use": "Remove the stone. Eat as is, stuff, chop into baking, or blend into smoothies and energy balls."
+ },
+ "dried-figs": {
+  "bio": "Chewy, sweet and full of crunchy seeds.",
+  "bring": "Fiber and copper.",
+  "chance": "Chop me into oats and I'll make them better.",
+  "prompt": [
+   "friends",
+   "Sweet and a little crunchy."
+  ],
+  "use": "Snack as is, chop into oats, baking and salads, or simmer into jams."
+ },
+ "raisins": {
+  "bio": "Small, sweet and always in the trail mix.",
+  "bring": "Carbs for energy and a little copper.",
+  "chance": "Sprinkle me on porridge and see what happens.",
+  "prompt": [
+   "fact",
+   "I'm a grape that spent some time in the sun."
+  ],
+  "use": "Snack as is, add to porridge, salads, baking and rice dishes. Choking risk for small children."
+ },
+ "prunes": {
+  "bio": "A plum with experience.",
+  "bring": "Copper and vitamin K.",
+  "chance": "Chop me into baking and I'll add sticky sweetness.",
+  "prompt": [
+   "flag",
+   "I'm well-known for helping digestion."
+  ],
+  "use": "Snack as is, chop into baking, or stew into compotes."
+ },
+ "dried-apricots": {
+  "bio": "Chewy, golden and lunchbox-ready.",
+  "bring": "Fiber, copper and vitamin E.",
+  "chance": "Chop me into couscous and I'll add little bursts of sweetness.",
+  "prompt": [
+   "friends",
+   "Sweet and dependable."
+  ],
+  "use": "Snack, chop into grain salads, tagines and baking."
+ },
+ "black-olives": {
+  "bio": "Salty, rich and great on pizza.",
+  "bring": "Rich, savoury flavour in a small bite.",
+  "chance": "Put me on a pizza and I'll give it the salty kick.",
+  "prompt": [
+   "fact",
+   "Olives are cured to remove bitterness before you eat them."
+  ],
+  "use": "Add to pizzas, pastas, salads and sauces. Watch for pits."
+ },
+ "almonds": {
+  "bio": "Crunchy, smooth-talking and great in milk form.",
+  "bring": "Vitamin E, copper, manganese, riboflavin and biotin, with protein, fiber and magnesium.",
+  "chance": "Toast me lightly and I'll be irresistible.",
+  "prompt": [
+   "flag",
+   "A small handful of me is a satisfying snack."
+  ],
+  "use": "Snack raw or toasted, slice onto oats and salads, or blend into butter."
+ },
+ "brazil-nuts": {
+  "bio": "Big nut, bigger selenium energy.",
+  "bring": "Selenium (a lot), magnesium and copper, with zinc and vitamin E.",
+  "chance": "Have just a couple of me. That's all you need.",
+  "prompt": [
+   "flag",
+   "I'm honest: a few a day is plenty because of my selenium."
+  ],
+  "use": "Eat a couple as a snack or chop into granola. Stick to a few at a time."
+ },
+ "cashews": {
+  "bio": "Creamy, buttery and curry-friendly.",
+  "bring": "Copper and manganese, with protein, magnesium, zinc and more.",
+  "chance": "Blend me with water and I'll become a creamy sauce.",
+  "prompt": [
+   "fact",
+   "I grow attached to a fruit called the cashew apple."
+  ],
+  "use": "Snack roasted, toss into stir-fries and curries, or soak and blend into creamy sauces."
+ },
+ "chestnuts": {
+  "bio": "Soft, sweet and best roasted in winter.",
+  "bring": "Copper and vitamin C, which is rare for a nut.",
+  "chance": "Roast me and I'll make your whole street smell amazing.",
+  "prompt": [
+   "date",
+   "A winter market with roasted chestnuts."
+  ],
+  "use": "Cut a cross in the shell, roast or boil, then peel. Add to stuffings, soups and desserts."
+ },
+ "hazelnuts": {
+  "bio": "Sweet, toasty and friends with chocolate.",
+  "bring": "Vitamin E, copper and manganese, with magnesium and thiamin.",
+  "chance": "Toast me and rub off my skins for the best flavour.",
+  "prompt": [
+   "friends",
+   "Sweet and a little bit fancy."
+  ],
+  "use": "Toast and rub off skins, then snack, chop into baking and salads, or blend into spreads."
+ },
+ "macadamia-nuts": {
+  "bio": "Buttery, rich and a little luxurious.",
+  "bring": "Manganese and thiamin, with copper and selenium.",
+  "chance": "Bake me into cookies and I'll make them legendary.",
+  "prompt": [
+   "flag",
+   "I'm creamy without trying."
+  ],
+  "use": "Snack, chop into cookies and granola, or blend into creamy spreads. Keep away from dogs."
+ },
+ "pecans": {
+  "bio": "Buttery, sweet and pie-famous.",
+  "bring": "Copper, manganese and biotin, with zinc and thiamin.",
+  "chance": "Toast me and toss me on a salad.",
+  "prompt": [
+   "date",
+   "A cozy afternoon baking pie."
+  ],
+  "use": "Snack, toast for salads, chop into baking and oats."
+ },
+ "pine-nuts": {
+  "bio": "Small, buttery and pesto-essential.",
+  "bring": "Copper and manganese, with magnesium, zinc and vitamin E.",
+  "chance": "Toast me lightly in a dry pan. Watch me closely.",
+  "prompt": [
+   "flag",
+   "I toast fast, so don't walk away."
+  ],
+  "use": "Toast gently in a dry pan, then sprinkle over salads and pasta, or blend into pesto."
+ },
+ "pistachios": {
+  "bio": "Green, salty and a little addictive.",
+  "bring": "Copper, thiamin and vitamin B6, with protein and more.",
+  "chance": "Crack me open one by one. Slow snacking.",
+  "prompt": [
+   "fact",
+   "My shells split open naturally as I ripen."
+  ],
+  "use": "Snack from the shell, chop onto yogurt and salads, or blend into pesto."
+ },
+ "walnuts": {
+  "bio": "Brain-shaped and full of good fats.",
+  "bring": "Omega-3 fats, copper and manganese, with magnesium and more.",
+  "chance": "Toast me and crumble me over a salad.",
+  "prompt": [
+   "fact",
+   "Yes, I do look like a tiny brain."
+  ],
+  "use": "Snack, toast for salads and oats, or chop into baking."
+ },
+ "black-walnuts": {
+  "bio": "Bold, earthy and wild-tasting.",
+  "bring": "Omega-3 fats, copper and manganese, with protein and more.",
+  "chance": "Bake me into cookies for a bolder flavour.",
+  "prompt": [
+   "swipe",
+   "...like a strong flavour."
+  ],
+  "use": "Use in baking and ice creams, or sprinkle over salads. Stronger than regular walnuts."
+ },
+ "coconut-meat": {
+  "bio": "Tropical, chewy and creamy.",
+  "bring": "Copper and manganese.",
+  "chance": "Shred me into curries or snacks for a tropical touch.",
+  "prompt": [
+   "fact",
+   "I'm technically a fruit, called a drupe."
+  ],
+  "use": "Eat fresh, shred into curries, baking and granola, or blend into milk."
+ },
+ "peanuts": {
+  "bio": "Technically a legume. Spiritually a nut.",
+  "bring": "Niacin and manganese, with protein, magnesium and more.",
+  "chance": "Turn me into butter and I'll be your favourite spread.",
+  "prompt": [
+   "fact",
+   "I grow underground."
+  ],
+  "use": "Snack roasted, add to stir-fries and salads, or blend into peanut butter. A common allergen."
+ },
+ "chia-seeds": {
+  "bio": "Tiny, but I make pudding.",
+  "bring": "Fiber, omega-3 fats, magnesium, phosphorus, selenium and more.",
+  "chance": "Soak me overnight and I'll turn into pudding.",
+  "prompt": [
+   "fact",
+   "I can soak up many times my weight in water."
+  ],
+  "use": "Soak in milk or juice for pudding, or sprinkle on oats and smoothies."
+ },
+ "flaxseeds": {
+  "bio": "Small, shiny and full of good fats.",
+  "bring": "Omega-3 fats, fiber, magnesium, copper, selenium and more.",
+  "chance": "Grind me first. Whole, I tend to pass through.",
+  "prompt": [
+   "flag",
+   "I'll replace an egg in baking if you mix me with water."
+  ],
+  "use": "Grind before eating. Sprinkle on oats, yogurt and smoothies, or mix with water as an egg replacement."
+ },
+ "hemp-seeds": {
+  "bio": "Nutty, soft and easy to sprinkle.",
+  "bring": "Magnesium, phosphorus, zinc, copper, manganese and thiamin, with protein.",
+  "chance": "Sprinkle me on your bowl and I'll add a nutty bite.",
+  "prompt": [
+   "friends",
+   "Soft-shelled and easygoing."
+  ],
+  "use": "Sprinkle hulled seeds on salads, oats, yogurt and smoothies."
+ },
+ "pumpkin-seeds": {
+  "bio": "Green, crunchy and great toasted.",
+  "bring": "Magnesium, phosphorus, zinc, copper and manganese, with protein and iron.",
+  "chance": "Toast me with a pinch of salt and I'll be your new snack.",
+  "prompt": [
+   "fact",
+   "I'm also called pepitas."
+  ],
+  "use": "Toast and snack, sprinkle on salads, soups and grains."
+ },
+ "sesame-seeds": {
+  "bio": "Tiny but mighty.",
+  "bring": "Calcium, iron, magnesium, zinc, copper and manganese.",
+  "chance": "Toast me and sprinkle me on noodles.",
+  "prompt": [
+   "fact",
+   "Ground into a paste, I'm tahini."
+  ],
+  "use": "Toast lightly and sprinkle over salads, noodles and stir-fries. A common allergen."
+ },
+ "sunflower-seeds": {
+  "bio": "Sunny, crunchy and great for snacking.",
+  "bring": "Vitamin E, selenium, magnesium, copper, manganese and more.",
+  "chance": "Toss me on a salad and I'll add crunch.",
+  "prompt": [
+   "flag",
+   "I come from the happiest flower."
+  ],
+  "use": "Snack, sprinkle on salads and baking, or blend into butter."
+ },
+ "adzuki-beans": {
+  "bio": "Small, red and secretly sweet.",
+  "bring": "Fiber, folate, copper and manganese, with protein and iron.",
+  "chance": "Cook me with sugar and I'll become red bean paste.",
+  "prompt": [
+   "fact",
+   "I'm the bean in many sweet East Asian desserts."
+  ],
+  "use": "Soak and simmer until soft. Use in soups, rice, or sweetened as red bean paste."
+ },
+ "black-beans": {
+  "bio": "Dark, creamy and a burrito essential.",
+  "bring": "Fiber, folate and copper, with protein, iron and magnesium.",
+  "chance": "Simmer me with garlic and cumin and I'll fill your tacos.",
+  "prompt": [
+   "date",
+   "Taco night."
+  ],
+  "use": "Soak and boil until soft, or use canned and rinsed. Great in tacos, soups, rice and salads."
+ },
+ "black-eyed-peas": {
+  "bio": "Creamy, quick-cooking and good luck, apparently.",
+  "bring": "Fiber, folate and copper, with protein, iron and zinc.",
+  "chance": "Cook me with greens for a comforting meal.",
+  "prompt": [
+   "fact",
+   "I'm eaten for good luck on New Year's in the Southern US."
+  ],
+  "use": "Simmer until tender; they cook faster than most beans. Add to stews, salads and rice."
+ },
+ "chickpeas": {
+  "bio": "I'm hummus, falafel and so much more.",
+  "bring": "Fiber, folate, copper and manganese, with protein and iron.",
+  "chance": "Roast me crispy or blend me smooth. Your call.",
+  "prompt": [
+   "friends",
+   "Versatile. Very good at reinventing myself."
+  ],
+  "use": "Use canned and rinsed or soak and boil. Blend into hummus, roast until crispy, or add to curries."
+ },
+ "fava-beans": {
+  "bio": "Big, buttery and springtime fresh.",
+  "bring": "Folate and copper, with protein, fiber and manganese.",
+  "chance": "Pop me out of my pod and then out of my skin. Worth it.",
+  "prompt": [
+   "flag",
+   "Honest: people with G6PD deficiency should avoid me."
+  ],
+  "use": "Shell, blanch and pop off skins. Mash on toast or add to salads and pastas. Avoid if you have G6PD deficiency."
+ },
+ "great-northern-beans": {
+  "bio": "Mild, white and great in soup.",
+  "bring": "Fiber, folate, copper and manganese, with protein and iron.",
+  "chance": "Simmer me in a soup and I'll make it creamy.",
+  "prompt": [
+   "friends",
+   "Mild-mannered and comforting."
+  ],
+  "use": "Soak and simmer, or use canned. Add to soups, stews and bakes."
+ },
+ "red-kidney-beans": {
+  "bio": "Bold, red and chili's best friend.",
+  "bring": "Fiber, folate and copper, with protein and iron.",
+  "chance": "Simmer me in chili and I'll hold my shape.",
+  "prompt": [
+   "flag",
+   "I'm honest: dried me must be boiled hard first."
+  ],
+  "use": "Raw or undercooked dried kidney beans are toxic. Soak, then boil hard for at least 10 minutes before simmering. Canned ones are ready."
+ },
+ "lentils": {
+  "bio": "No soaking needed. I'm low maintenance.",
+  "bring": "Fiber, folate and copper, with protein, iron and zinc.",
+  "chance": "Simmer me with spices and I'll be the best dal.",
+  "prompt": [
+   "flag",
+   "I'm ready in 20 minutes."
+  ],
+  "use": "Rinse and simmer, no soaking needed. Use in dals, soups, salads and stews."
+ },
+ "lima-beans": {
+  "bio": "Buttery, pale green and creamy.",
+  "bring": "Fiber, copper and manganese, with protein, iron and folate.",
+  "chance": "Cook me with corn and you've got succotash.",
+  "prompt": [
+   "fact",
+   "I'm sometimes called the butter bean."
+  ],
+  "use": "Always cook well; don't eat raw. Use frozen or canned, or soak and boil dried ones."
+ },
+ "lupini-beans": {
+  "bio": "Big on protein, bright yellow, very snackable.",
+  "bring": "Protein, copper and manganese, with magnesium and zinc.",
+  "chance": "Snack on me pickled with a little salt.",
+  "prompt": [
+   "flag",
+   "I'm ready to eat from the jar."
+  ],
+  "use": "Buy pickled or prepared; dried ones need days of soaking to remove bitterness. People with a peanut allergy can react to lupin."
+ },
+ "mung-beans": {
+  "bio": "Small, green and cook up creamy.",
+  "bring": "Fiber and folate, with protein, magnesium and copper.",
+  "chance": "Cook me into a soup and I'll be comforting.",
+  "prompt": [
+   "fact",
+   "I'm the bean behind bean sprouts."
+  ],
+  "use": "Rinse and simmer into soups and dals, sprout, or use split as moong dal."
+ },
+ "navy-beans": {
+  "bio": "Small, white and baked-bean famous.",
+  "bring": "Fiber, folate, copper and manganese, with protein and iron.",
+  "chance": "Slow-bake me in a sauce and I'll be on your toast.",
+  "prompt": [
+   "fact",
+   "I'm the bean in most canned baked beans."
+  ],
+  "use": "Soak and simmer, or use canned. Add to soups and stews, or bake in sauce."
+ },
+ "pigeon-peas": {
+  "bio": "A tropical favourite with a nutty bite.",
+  "bring": "Fiber, folate and copper, with protein and manganese.",
+  "chance": "Cook me with rice for a classic Caribbean dish.",
+  "prompt": [
+   "friends",
+   "Hearty and hardworking."
+  ],
+  "use": "Simmer into dals (toor dal), stews and rice dishes."
+ },
+ "pinto-beans": {
+  "bio": "Speckled, creamy and great refried.",
+  "bring": "Fiber, folate and copper, with protein, iron and more.",
+  "chance": "Mash me and I'll be the best refried beans.",
+  "prompt": [
+   "fact",
+   "My name means 'painted' in Spanish."
+  ],
+  "use": "Soak and simmer, or use canned. Mash, add to burritos, soups and chili."
+ },
+ "soybeans": {
+  "bio": "Protein-packed and very versatile.",
+  "bring": "Protein, iron, copper and manganese, with fiber and more.",
+  "chance": "Turn me into tofu, milk or tempeh. I'm very flexible.",
+  "prompt": [
+   "fact",
+   "I'm the start of tofu, soy milk, miso and tempeh."
+  ],
+  "use": "Soak and boil well, then add to stews and salads. Mature soybeans need long cooking."
+ },
+ "split-peas": {
+  "bio": "I fall apart for you. Literally.",
+  "bring": "Fiber, with protein, copper and folate.",
+  "chance": "Simmer me and I'll turn into a thick, cozy soup.",
+  "prompt": [
+   "date",
+   "A rainy day with a big bowl of soup."
+  ],
+  "use": "Rinse and simmer, no soaking needed. Cook into soups and dals."
+ },
+ "urad-dal-black-gram": {
+  "bio": "Creamy, earthy and dosa-ready.",
+  "bring": "Fiber and folate, with protein, magnesium and more.",
+  "chance": "Soak me and grind me into a batter.",
+  "prompt": [
+   "fact",
+   "I'm a key ingredient in dosa and idli batter."
+  ],
+  "use": "Soak and grind into dosa and idli batter, or simmer into dal makhani."
+ },
+ "tofu-calcium-set": {
+  "bio": "Soft, mild and up for anything.",
+  "bring": "Calcium, iron and manganese, with protein and copper.",
+  "chance": "Press me, marinate me and pan-fry me until golden.",
+  "prompt": [
+   "flag",
+   "I take on any flavour you give me."
+  ],
+  "use": "Press out water, then pan-fry, bake, scramble, or add to soups and stir-fries."
+ },
+ "tempeh": {
+  "bio": "Firm, nutty and fermented.",
+  "bring": "Protein, copper, manganese and riboflavin, with iron and more.",
+  "chance": "Slice me thin, marinate me and fry me crisp.",
+  "prompt": [
+   "fact",
+   "I'm made from whole soybeans pressed into a cake."
+  ],
+  "use": "Slice and steam briefly, then marinate and fry, bake or crumble into sauces."
+ },
+ "amaranth": {
+  "bio": "Tiny grain, ancient history.",
+  "bring": "Magnesium, copper and manganese, with protein, fiber and iron.",
+  "chance": "Pop me like popcorn and you'll be surprised.",
+  "prompt": [
+   "fact",
+   "I can be popped like tiny popcorn."
+  ],
+  "use": "Simmer into porridge, add to soups, or pop in a hot dry pan."
+ },
+ "barley-pearled": {
+  "bio": "Chewy, comforting and great in soup.",
+  "bring": "Selenium, with fiber, iron, zinc and more.",
+  "chance": "Simmer me in soup and I'll make it hearty.",
+  "prompt": [
+   "friends",
+   "Chewy and dependable."
+  ],
+  "use": "Rinse and simmer 30 to 40 minutes. Add to soups, stews and grain salads. Contains gluten."
+ },
+ "buckwheat-groats": {
+  "bio": "Not wheat. Not even a grass. Still great.",
+  "bring": "Copper and manganese, with fiber and magnesium.",
+  "chance": "Toast me and cook me into a nutty porridge.",
+  "prompt": [
+   "fact",
+   "I'm a seed related to rhubarb."
+  ],
+  "use": "Rinse and simmer about 15 minutes, or toast first. Use in porridge, salads and pancakes."
+ },
+ "bulgur-wheat": {
+  "bio": "Quick, nutty and tabbouleh-famous.",
+  "bring": "Fiber and manganese, with magnesium and copper.",
+  "chance": "Soak me in hot water and I'm ready.",
+  "prompt": [
+   "flag",
+   "I'm pre-cooked, so I'm fast."
+  ],
+  "use": "Soak in boiling water or simmer briefly. Use in tabbouleh, pilafs and salads. Contains gluten."
+ },
+ "millet": {
+  "bio": "Small, golden and very adaptable.",
+  "bring": "Copper, with magnesium, phosphorus, zinc and more.",
+  "chance": "Cook me fluffy like rice or creamy like porridge.",
+  "prompt": [
+   "fact",
+   "I'm one of the oldest grains grown by people."
+  ],
+  "use": "Toast and simmer 20 minutes. Use like rice, or cook longer for porridge."
+ },
+ "oats": {
+  "bio": "Warm, comforting and the original breakfast hug.",
+  "bring": "Manganese and biotin, with protein, fiber and magnesium.",
+  "chance": "Soak me overnight and breakfast is ready.",
+  "prompt": [
+   "flag",
+   "I keep you full until lunch."
+  ],
+  "use": "Cook into porridge, soak overnight, or add to baking and smoothies. Look for gluten-free oats if needed."
+ },
+ "quinoa": {
+  "bio": "Fluffy, nutty and technically a seed.",
+  "bring": "Magnesium, copper and manganese, with protein, fiber and iron.",
+  "chance": "Rinse me first, then cook me fluffy.",
+  "prompt": [
+   "fact",
+   "I'm a seed, but I cook like a grain."
+  ],
+  "use": "Rinse well, simmer 15 minutes. Use in bowls, salads and as a side."
+ },
+ "brown-rice": {
+  "bio": "Chewy, nutty and whole.",
+  "bring": "Manganese, thiamin and niacin, with magnesium and more.",
+  "chance": "Pair me with stir-fry and I'll hold it all together.",
+  "prompt": [
+   "friends",
+   "Steady and wholesome."
+  ],
+  "use": "Rinse and simmer about 40 minutes. Use in bowls, stir-fries and salads."
+ },
+ "white-rice": {
+  "bio": "Fluffy, comforting and on every continent.",
+  "bring": "Manganese and quick energy, with copper and selenium.",
+  "chance": "Cook me just right and I'll be fluffy every time.",
+  "prompt": [
+   "flag",
+   "I go with just about everything."
+  ],
+  "use": "Rinse and simmer, or use a rice cooker. Cool leftovers quickly and keep them in the fridge."
+ },
+ "wild-rice": {
+  "bio": "Not actually rice. Still delicious.",
+  "bring": "Protein, carbs, magnesium, zinc and more.",
+  "chance": "Mix me with mushrooms and I'll be the star of dinner.",
+  "prompt": [
+   "fact",
+   "I'm the seed of a water grass."
+  ],
+  "use": "Rinse and simmer 45 minutes until the grains split. Add to soups, salads and pilafs."
+ },
+ "rye-berries": {
+  "bio": "Earthy, chewy and bread-famous.",
+  "bring": "Fiber and manganese, with magnesium, zinc and more.",
+  "chance": "Simmer me and toss me into a hearty salad.",
+  "prompt": [
+   "friends",
+   "Hearty and grounded."
+  ],
+  "use": "Soak, then simmer about an hour. Add to salads and soups. Contains gluten."
+ },
+ "sorghum": {
+  "bio": "Chewy, mild and naturally gluten-free.",
+  "bring": "Manganese, with fiber, magnesium and more.",
+  "chance": "Pop me in a pan like popcorn.",
+  "prompt": [
+   "fact",
+   "I can be popped like a tiny popcorn."
+  ],
+  "use": "Simmer about an hour for chewy grains, or pop in a hot dry pan."
+ },
+ "spelt": {
+  "bio": "Ancient, nutty and a bit sweeter than wheat.",
+  "bring": "Copper, manganese and niacin, with protein, fiber and more.",
+  "chance": "Simmer me and toss me into soups.",
+  "prompt": [
+   "fact",
+   "I'm an ancient form of wheat."
+  ],
+  "use": "Simmer whole grains about an hour. Use in salads and soups. Contains gluten."
+ },
+ "teff": {
+  "bio": "Tiny grain, injera-famous.",
+  "bring": "Copper, manganese and thiamin, with protein, fiber and iron.",
+  "chance": "Cook me into porridge and you'll get a nutty surprise.",
+  "prompt": [
+   "fact",
+   "I'm the main ingredient in injera, a spongy Ethiopian flatbread."
+  ],
+  "use": "Simmer into porridge, or use teff flour for injera and baking."
+ },
+ "kamut-khorasan-wheat": {
+  "bio": "Big, buttery grains with an ancient story.",
+  "bring": "Fiber, zinc, copper, manganese, selenium and niacin.",
+  "chance": "Simmer me and I'll be chewy and nutty.",
+  "prompt": [
+   "flag",
+   "My grains are bigger than regular wheat."
+  ],
+  "use": "Soak, then simmer about an hour. Use in salads and soups. Contains gluten."
+ },
+ "wheat-berries": {
+  "bio": "Whole wheat in its natural form.",
+  "bring": "Copper, manganese and selenium, with protein and fiber.",
+  "chance": "Simmer me and toss me into salads for a chewy bite.",
+  "prompt": [
+   "friends",
+   "Wholesome. Grounded."
+  ],
+  "use": "Soak, then simmer about an hour. Use in salads and soups. Contains gluten."
+ },
+ "whole-milk": {
+  "bio": "Creamy, classic and a cereal's best friend.",
+  "bring": "Calcium, riboflavin, vitamin B12 and iodine, with protein and vitamin D.",
+  "chance": "Warm me up with a bit of cinnamon for a cozy evening.",
+  "prompt": [
+   "flag",
+   "I pair well with cookies."
+  ],
+  "use": "Drink it, pour on cereal, or use in sauces, baking and porridge. Keep it cold."
+ },
+ "skim-milk": {
+  "bio": "All the calcium, a lighter feel.",
+  "bring": "Calcium, phosphorus, riboflavin, vitamin B12 and iodine, with protein.",
+  "chance": "Froth me for a light latte-style drink.",
+  "prompt": [
+   "friends",
+   "Light and dependable."
+  ],
+  "use": "Drink it, pour on cereal or use in smoothies and cooking."
+ },
+ "goat-s-milk": {
+  "bio": "A little tangy, a lot interesting.",
+  "bring": "Calcium, phosphorus and riboflavin, with protein and potassium.",
+  "chance": "Try me in your next smoothie.",
+  "prompt": [
+   "fact",
+   "Much of the world drinks goat's milk."
+  ],
+  "use": "Drink it or use like cow's milk in cooking and baking. Still contains lactose."
+ },
+ "plain-yogurt": {
+  "bio": "Creamy, tangy and endlessly flexible.",
+  "bring": "Vitamin B12, with protein, calcium and riboflavin.",
+  "chance": "Top me with fruit and honey for a great breakfast.",
+  "prompt": [
+   "flag",
+   "I can go sweet or savoury."
+  ],
+  "use": "Eat with fruit and oats, use in dips and marinades, or dollop on curries and soups."
+ },
+ "greek-yogurt": {
+  "bio": "Thick, creamy and seriously filling.",
+  "bring": "Protein, vitamin B12, selenium, riboflavin and iodine.",
+  "chance": "Swirl me with honey and berries.",
+  "prompt": [
+   "fact",
+   "I'm strained, which is why I'm so thick."
+  ],
+  "use": "Eat with fruit and nuts, use in dips, sauces and baking, or swap for sour cream."
+ },
+ "cheddar-cheese": {
+  "bio": "Sharp, classic and great on toast.",
+  "bring": "Protein, calcium, zinc, vitamin B12 and more, in a small slice.",
+  "chance": "Melt me on a sandwich and I'll be your favourite.",
+  "prompt": [
+   "friends",
+   "Sharp wit. Melts under pressure."
+  ],
+  "use": "Slice into sandwiches, grate over dishes, or melt in sauces."
+ },
+ "swiss-cheese": {
+  "bio": "Holey, nutty and very mild-mannered.",
+  "bring": "Calcium and vitamin B12, with protein, zinc and selenium.",
+  "chance": "Melt me into a toastie.",
+  "prompt": [
+   "fact",
+   "My holes come from bubbles of gas made while I'm aged."
+  ],
+  "use": "Slice into sandwiches, melt into toasties and fondue."
+ },
+ "goat-cheese-hard": {
+  "bio": "Firm, tangy and full of character.",
+  "bring": "Calcium, copper and riboflavin, with protein and vitamin A.",
+  "chance": "Shave me over a salad and taste the difference.",
+  "prompt": [
+   "friends",
+   "Tangy, a little bit bold."
+  ],
+  "use": "Shave over salads, pastas and roasted vegetables, or enjoy with fruit."
+ },
+ "mozzarella": {
+  "bio": "Soft, stretchy and the pizza legend.",
+  "bring": "Vitamin B12, with protein and calcium.",
+  "chance": "Melt me on pizza and I'll stretch for you.",
+  "prompt": [
+   "flag",
+   "I'm famous for my cheese pull."
+  ],
+  "use": "Tear over pizza, salads and pastas, or bake until golden."
+ },
+ "feta": {
+  "bio": "Salty, crumbly and Mediterranean.",
+  "bring": "Vitamin B12, with protein and riboflavin.",
+  "chance": "Crumble me over a salad.",
+  "prompt": [
+   "fact",
+   "Traditional feta is made from sheep's milk or a mix with goat's milk."
+  ],
+  "use": "Crumble over salads, bake into pastries, or roast with vegetables."
+ },
+ "cottage-cheese": {
+  "bio": "Lumpy, mild and full of protein.",
+  "bring": "Protein, vitamin B12 and iodine, with selenium and more.",
+  "chance": "Pair me with fruit and you'll be surprised.",
+  "prompt": [
+   "flag",
+   "I'm a high-protein snack."
+  ],
+  "use": "Eat with fruit, spread on toast, or use in pancakes and baking."
+ },
+ "eggs": {
+  "bio": "Scrambled, fried, poached. I'm adaptable.",
+  "bring": "Choline, selenium, vitamin B12, biotin and iodine, with protein.",
+  "chance": "Cook me sunny side up and I'll brighten your morning.",
+  "prompt": [
+   "friends",
+   "Reliable. Always cracking jokes."
+  ],
+  "use": "Cook until whites are set: scrambled, boiled, fried, poached or baked. Cook fully for young children and pregnant people."
+ },
+ "soy-milk": {
+  "bio": "Creamy, plant-based and a little nutty.",
+  "bring": "Calcium, copper, thiamin, riboflavin and vitamin B12, with protein. Added vitamins vary by brand.",
+  "chance": "Froth me for your coffee.",
+  "prompt": [
+   "flag",
+   "I'm high in protein for a plant milk."
+  ],
+  "use": "Drink, pour on cereal, or use in cooking and baking. Check the carton for added calcium and vitamins."
+ },
+ "almond-milk": {
+  "bio": "Light, nutty and plant-based.",
+  "bring": "Calcium and vitamin E, with vitamin A and vitamin D. Added vitamins vary by brand.",
+  "chance": "Blend me into a smoothie.",
+  "prompt": [
+   "fact",
+   "I'm made by blending almonds with water."
+  ],
+  "use": "Drink, pour on cereal, or blend into smoothies. Low in protein, so pair with other protein foods."
+ },
+ "coconut-milk-drink": {
+  "bio": "Light, tropical and dairy-free.",
+  "bring": "Calcium and vitamin B12, with vitamin A and vitamin D. Added vitamins vary by brand.",
+  "chance": "Pour me on cereal for a tropical start.",
+  "prompt": [
+   "friends",
+   "Laid-back. Tropical."
+  ],
+  "use": "Drink, pour on cereal, or blend into smoothies. Different from canned coconut milk for cooking."
+ },
+ "rice-milk": {
+  "bio": "Mild, sweet and very gentle.",
+  "bring": "Calcium, manganese, riboflavin and vitamin B12. Added vitamins vary by brand.",
+  "chance": "Pour me on cereal for a gentle sweetness.",
+  "prompt": [
+   "flag",
+   "I'm free from most common allergens."
+  ],
+  "use": "Drink, pour on cereal, or use in baking. Low in protein. Not recommended as a main drink for young children."
+ },
+ "chicken-breast": {
+  "bio": "Lean, mild and goes with everything.",
+  "bring": "Protein, selenium, niacin and vitamin B6.",
+  "chance": "Marinate me and grill me and you'll have dinner in no time.",
+  "prompt": [
+   "flag",
+   "I take on any flavour."
+  ],
+  "use": "Cook until no longer pink inside (74 °C / 165 °F). Grill, bake, poach or stir-fry."
+ },
+ "chicken-thigh": {
+  "bio": "Juicier than my breast cousin. Just saying.",
+  "bring": "Protein, selenium, niacin, pantothenic acid and vitamin B6.",
+  "chance": "Roast me until crispy and you'll see why I'm a favourite.",
+  "prompt": [
+   "friends",
+   "Juicy and forgiving."
+  ],
+  "use": "Cook to 74 °C / 165 °F. Roast, grill, braise or stir-fry."
+ },
+ "chicken-liver": {
+  "bio": "Small, rich and seriously nutrient-dense.",
+  "bring": "Vitamin A, iron, folate, vitamin B12 and much more.",
+  "chance": "Sauté me quickly with onions and I'll be rich and tender.",
+  "prompt": [
+   "flag",
+   "Honest: I'm very high in vitamin A, so not every day."
+  ],
+  "use": "Cook until no longer pink. Very high in vitamin A; not advised in pregnancy, and best as an occasional food."
+ },
+ "turkey-breast": {
+  "bio": "Lean, mild and not just for holidays.",
+  "bring": "Protein, selenium, niacin and vitamin B6.",
+  "chance": "Roast me and slice me for sandwiches all week.",
+  "prompt": [
+   "fact",
+   "I'm a holiday favourite in many countries."
+  ],
+  "use": "Cook to 74 °C / 165 °F. Roast, grill or slice for sandwiches."
+ },
+ "duck": {
+  "bio": "Rich, flavourful and a bit fancy.",
+  "bring": "Protein, zinc, copper, selenium, riboflavin and more.",
+  "chance": "Crisp my skin and I'll be unforgettable.",
+  "prompt": [
+   "date",
+   "A fancy dinner out."
+  ],
+  "use": "Cook through. Score the skin and render it slowly in a pan until crispy, or roast."
+ },
+ "beef-sirloin-steak": {
+  "bio": "Classic, hearty and great on the grill.",
+  "bring": "Protein, zinc, selenium, niacin, vitamin B6 and vitamin B12.",
+  "chance": "Grill me, let me rest, slice me thin.",
+  "prompt": [
+   "flag",
+   "Let me rest before slicing. I'm worth the wait."
+  ],
+  "use": "Grill, pan-sear or broil. Cook to at least 63 °C / 145 °F and rest before slicing."
+ },
+ "ground-beef-85-lean": {
+  "bio": "Burgers, tacos, sauces. Very versatile.",
+  "bring": "Protein, zinc, selenium, niacin and vitamin B12.",
+  "chance": "Shape me into a burger and grill me.",
+  "prompt": [
+   "friends",
+   "Flexible. Good at being lots of things."
+  ],
+  "use": "Cook until no pink remains (71 °C / 160 °F). Use in burgers, sauces, tacos and meatballs."
+ },
+ "beef-liver": {
+  "bio": "Nutrient-dense, rich and not for everyone.",
+  "bring": "Vitamin A, vitamin B12, iron, copper, folate and so much more.",
+  "chance": "Cook me quickly with onions for a classic.",
+  "prompt": [
+   "flag",
+   "Honest: very high in vitamin A, so not every day."
+  ],
+  "use": "Cook through, slice thin and sear briefly. Very high in vitamin A; not advised in pregnancy, and best as an occasional food."
+ },
+ "pork-chop": {
+  "bio": "Juicy, hearty and great with apples.",
+  "bring": "Protein, selenium, thiamin, niacin and vitamin B6.",
+  "chance": "Sear me and serve me with apple sauce.",
+  "prompt": [
+   "fact",
+   "I'm one of the best food sources of thiamin."
+  ],
+  "use": "Cook to 63 °C / 145 °F and rest 3 minutes. Pan-sear, grill or bake."
+ },
+ "pork-tenderloin": {
+  "bio": "Lean, tender and fast to cook.",
+  "bring": "Protein, selenium, thiamin, riboflavin, niacin, vitamin B6 and vitamin B12.",
+  "chance": "Roast me with herbs and slice me thin.",
+  "prompt": [
+   "flag",
+   "I cook fast for a roast."
+  ],
+  "use": "Cook to 63 °C / 145 °F and rest. Roast whole, or slice into medallions."
+ },
+ "lamb-leg": {
+  "bio": "Rich, tender and great with herbs.",
+  "bring": "Protein, zinc, selenium, niacin and vitamin B12.",
+  "chance": "Roast me with rosemary and garlic.",
+  "prompt": [
+   "date",
+   "A big family dinner."
+  ],
+  "use": "Roast, grill or slow-cook. Cook to at least 63 °C / 145 °F, or longer for slow-cooked dishes."
+ },
+ "bison-ground": {
+  "bio": "Lean, rich and a little wild.",
+  "bring": "Protein, zinc, selenium, niacin and vitamin B12.",
+  "chance": "Grill me into a burger.",
+  "prompt": [
+   "fact",
+   "I'm leaner than many types of beef."
+  ],
+  "use": "Cook until no pink remains (71 °C / 160 °F). Use like ground beef."
+ },
+ "venison": {
+  "bio": "Lean, rich and a little gamey.",
+  "bring": "Protein, iron, zinc, copper, riboflavin and niacin.",
+  "chance": "Cook me medium and slice me thin.",
+  "prompt": [
+   "swipe",
+   "...like trying something different."
+  ],
+  "use": "Sear quickly or slow-braise. Very lean, so don't overcook steaks."
+ },
+ "goat-meat": {
+  "bio": "Lean, flavourful and loved around the world.",
+  "bring": "Protein, zinc, copper, riboflavin, niacin and vitamin B12.",
+  "chance": "Slow-cook me in a curry and I'll be tender.",
+  "prompt": [
+   "fact",
+   "Goat is one of the most widely eaten meats in the world."
+  ],
+  "use": "Slow-cook in curries, stews and braises until tender."
+ },
+ "atlantic-salmon-farmed": {
+  "bio": "Rich, buttery and full of good fats.",
+  "bring": "Omega-3 fats, vitamin D, vitamin B12, selenium and more.",
+  "chance": "Bake me with lemon and dill.",
+  "prompt": [
+   "flag",
+   "I'm a good source of vitamin D."
+  ],
+  "use": "Bake, grill or pan-sear until it flakes. Cook to 63 °C / 145 °F."
+ },
+ "atlantic-salmon-wild": {
+  "bio": "Lean, bold and a strong swimmer.",
+  "bring": "Omega-3 fats, vitamin B12, selenium, copper and more.",
+  "chance": "Grill me with a little lemon.",
+  "prompt": [
+   "fact",
+   "Wild salmon swim upstream to where they were born."
+  ],
+  "use": "Grill, bake or pan-sear until it flakes. Cook to 63 °C / 145 °F."
+ },
+ "sockeye-salmon": {
+  "bio": "Deep red, rich and full of flavour.",
+  "bring": "Vitamin D, vitamin B12, selenium, niacin and more.",
+  "chance": "Sear me quickly so I stay tender.",
+  "prompt": [
+   "fact",
+   "My bright red colour comes from what I eat."
+  ],
+  "use": "Pan-sear, grill or bake briefly until it flakes. Cook to 63 °C / 145 °F."
+ },
+ "pink-salmon": {
+  "bio": "Mild, light and often in a can.",
+  "bring": "Vitamin D, vitamin B12, omega-3 fats, selenium and more.",
+  "chance": "Mix me into a salad or patties.",
+  "prompt": [
+   "flag",
+   "Canned me is affordable and ready to eat."
+  ],
+  "use": "Use canned in sandwiches, patties and salads, or bake fresh fillets."
+ },
+ "atlantic-mackerel": {
+  "bio": "Rich, oily and full of flavour.",
+  "bring": "Omega-3 fats, vitamin B12, selenium, riboflavin and more.",
+  "chance": "Grill me with lemon and herbs.",
+  "prompt": [
+   "friends",
+   "Bold and a little oily. In a good way."
+  ],
+  "use": "Grill, bake or smoke. Cook until it flakes."
+ },
+ "atlantic-herring": {
+  "bio": "Small, silver and pickled to perfection.",
+  "bring": "Omega-3 fats, vitamin D, vitamin B12, selenium and more.",
+  "chance": "Pickle me and serve me on rye bread.",
+  "prompt": [
+   "fact",
+   "I swim in giant schools."
+  ],
+  "use": "Eat pickled, smoked or grilled. Cook fresh herring until it flakes."
+ },
+ "sardines": {
+  "bio": "Small, mighty and canned with care.",
+  "bring": "Omega-3 fats, vitamin D, vitamin B12, selenium, copper and more.",
+  "chance": "Mash me on toast with lemon.",
+  "prompt": [
+   "flag",
+   "My soft bones are edible, so you get bonus calcium."
+  ],
+  "use": "Eat canned on toast and salads, or grill fresh. The soft bones are edible."
+ },
+ "anchovies": {
+  "bio": "Tiny, salty and a secret flavour weapon.",
+  "bring": "Iron, copper, selenium, riboflavin, niacin and vitamin B12.",
+  "chance": "Melt me into a pasta sauce and taste the depth.",
+  "prompt": [
+   "swipe",
+   "...like a bold little flavour."
+  ],
+  "use": "Melt into pasta sauces and dressings, or lay on pizza. Very salty, so use a little."
+ },
+ "rainbow-trout-wild": {
+  "bio": "Colourful, mild and freshwater-famous.",
+  "bring": "Omega-3 fats, vitamin B12, selenium and niacin.",
+  "chance": "Pan-fry me with butter and lemon.",
+  "prompt": [
+   "fact",
+   "My colours shimmer like a rainbow."
+  ],
+  "use": "Pan-fry, bake or grill until it flakes. Cook to 63 °C / 145 °F."
+ },
+ "tuna-light": {
+  "bio": "Canned, convenient and sandwich-ready.",
+  "bring": "Protein, selenium, niacin and vitamin B12.",
+  "chance": "Mix me with mayo and pile me on bread.",
+  "prompt": [
+   "flag",
+   "I'm one of the lower-mercury tuna choices."
+  ],
+  "use": "Use canned in sandwiches, salads and pasta. Children and pregnant people should follow local fish guidance."
+ },
+ "yellowfin-tuna": {
+  "bio": "Lean, meaty and seared to perfection.",
+  "bring": "Protein, phosphorus, selenium, niacin, vitamin B6 and vitamin B12.",
+  "chance": "Sear me quickly and slice me thin.",
+  "prompt": [
+   "flag",
+   "I'm very lean."
+  ],
+  "use": "Sear briefly or grill. Higher in mercury than light tuna, so children and pregnant people should limit it."
+ },
+ "atlantic-cod": {
+  "bio": "Mild, flaky and fish-and-chips famous.",
+  "bring": "Protein, selenium, vitamin B12 and iodine.",
+  "chance": "Bake me with herbs and lemon.",
+  "prompt": [
+   "friends",
+   "Mild and easy to get along with."
+  ],
+  "use": "Bake, poach or pan-fry until it flakes. Cook to 63 °C / 145 °F."
+ },
+ "haddock": {
+  "bio": "Mild, flaky and great with breadcrumbs.",
+  "bring": "Protein, selenium, niacin and vitamin B12.",
+  "chance": "Bake me with a crunchy topping.",
+  "prompt": [
+   "fact",
+   "I'm a classic choice for fish and chips."
+  ],
+  "use": "Bake, poach or pan-fry until it flakes."
+ },
+ "halibut": {
+  "bio": "Big, meaty and mild.",
+  "bring": "Protein, selenium, niacin, vitamin B6, vitamin B12 and vitamin D.",
+  "chance": "Grill me and keep it simple.",
+  "prompt": [
+   "fact",
+   "I'm one of the biggest flatfish in the sea."
+  ],
+  "use": "Grill, bake or pan-sear until it flakes. Don't overcook; it's lean."
+ },
+ "alaska-pollock": {
+  "bio": "Mild, flaky and in more foods than you think.",
+  "bring": "Protein, selenium, niacin and vitamin B12.",
+  "chance": "Bake me with breadcrumbs.",
+  "prompt": [
+   "fact",
+   "I'm often used to make fish sticks and imitation crab."
+  ],
+  "use": "Bake, pan-fry or poach until it flakes."
+ },
+ "flounder-and-sole": {
+  "bio": "Flat, mild and cooks in minutes.",
+  "bring": "Protein, phosphorus, selenium and vitamin B12.",
+  "chance": "Pan-fry me in butter and lemon.",
+  "prompt": [
+   "fact",
+   "Both my eyes are on one side of my head."
+  ],
+  "use": "Pan-fry or bake briefly; thin fillets cook in minutes."
+ },
+ "tilapia": {
+  "bio": "Mild, affordable and very easy to cook.",
+  "bring": "Protein, selenium, niacin and vitamin B12.",
+  "chance": "Season me well and pan-fry me.",
+  "prompt": [
+   "flag",
+   "I'm mild, so I take on any spice blend."
+  ],
+  "use": "Pan-fry, bake or grill until it flakes."
+ },
+ "catfish-farmed": {
+  "bio": "Southern-famous and great when crispy.",
+  "bring": "Protein and vitamin B12, with phosphorus and more.",
+  "chance": "Coat me in cornmeal and fry me.",
+  "prompt": [
+   "fact",
+   "I'm named after my whisker-like barbels."
+  ],
+  "use": "Fry, bake or grill until it flakes."
+ },
+ "sea-bass": {
+  "bio": "Mild, buttery and elegant.",
+  "bring": "Protein, selenium, vitamin B6 and omega-3 fats.",
+  "chance": "Roast me whole with lemon and herbs.",
+  "prompt": [
+   "date",
+   "A seaside dinner."
+  ],
+  "use": "Roast whole, pan-sear fillets skin-side down, or bake."
+ },
+ "snapper": {
+  "bio": "Red skin, white flesh, great on the grill.",
+  "bring": "Protein, selenium, vitamin B6 and vitamin B12.",
+  "chance": "Grill me whole with herbs.",
+  "prompt": [
+   "friends",
+   "Bright. Fresh. Fun."
+  ],
+  "use": "Grill or roast whole, or pan-sear fillets."
+ },
+ "mahi-mahi": {
+  "bio": "Colourful, mild and taco-ready.",
+  "bring": "Protein, selenium, niacin, vitamin B6 and vitamin B12.",
+  "chance": "Grill me and put me in a taco.",
+  "prompt": [
+   "fact",
+   "My name means 'very strong' in Hawaiian."
+  ],
+  "use": "Grill, bake or pan-sear until it flakes."
+ },
+ "swordfish": {
+  "bio": "Meaty, bold and grill-ready.",
+  "bring": "Protein, selenium, niacin, vitamin B6, vitamin B12 and vitamin D.",
+  "chance": "Grill me like a steak.",
+  "prompt": [
+   "flag",
+   "Honest: I'm high in mercury, so not for kids or pregnancy."
+  ],
+  "use": "Grill or pan-sear like a steak. High in mercury: children and pregnant people should avoid it."
+ },
+ "shrimp": {
+  "bio": "Small, pink and party-ready.",
+  "bring": "Protein, selenium, copper, phosphorus, choline and vitamin B12.",
+  "chance": "Cook me for two minutes and I'll be perfect.",
+  "prompt": [
+   "flag",
+   "I'm ready fast. Pink means done."
+  ],
+  "use": "Cook until pink and opaque. Grill, stir-fry or boil. A common allergen."
+ },
+ "blue-crab": {
+  "bio": "Sweet, delicate and worth cracking.",
+  "bring": "Protein, zinc, copper, selenium and vitamin B12.",
+  "chance": "Pick me out and make crab cakes.",
+  "prompt": [
+   "swipe",
+   "...love a messy dinner."
+  ],
+  "use": "Steam or boil, then pick the meat. Use in crab cakes, salads and pasta."
+ },
+ "lobster": {
+  "bio": "Fancy, sweet and great with butter.",
+  "bring": "Protein, zinc, copper, selenium, pantothenic acid and vitamin B12.",
+  "chance": "Steam me and serve me with lemon.",
+  "prompt": [
+   "date",
+   "A special celebration."
+  ],
+  "use": "Steam or boil until the shell is bright red. Serve with lemon and butter."
+ },
+ "clams": {
+  "bio": "Small shells, big ocean flavour.",
+  "bring": "Vitamin B12 (lots), iron, zinc, copper, selenium and more.",
+  "chance": "Toss me into pasta with garlic.",
+  "prompt": [
+   "fact",
+   "Clams are some of the richest sources of vitamin B12."
+  ],
+  "use": "Scrub and steam until shells open; discard any that stay closed. Add to pasta and chowder."
+ },
+ "mussels": {
+  "bio": "Shiny shells, sweet inside.",
+  "bring": "Protein, iron, zinc, manganese, selenium, vitamin B12 and more.",
+  "chance": "Steam me with garlic and herbs.",
+  "prompt": [
+   "flag",
+   "I'm quick to cook. Five minutes."
+  ],
+  "use": "Scrub, steam until shells open, and discard any that stay closed."
+ },
+ "oysters-wild": {
+  "bio": "Briny, rich and very ocean.",
+  "bring": "Zinc (loads), iron, copper, selenium, vitamin B12 and more.",
+  "chance": "Grill me with a little butter.",
+  "prompt": [
+   "flag",
+   "Honest: cooked me is safer than raw me."
+  ],
+  "use": "Cooked oysters are safest; raw oysters carry a food poisoning risk, especially for children, pregnant people and older adults."
+ },
+ "octopus": {
+  "bio": "Eight arms, lots of flavour.",
+  "bring": "Protein, iron, zinc, copper, selenium, vitamin B12 and more.",
+  "chance": "Simmer me until tender, then grill me.",
+  "prompt": [
+   "fact",
+   "Octopuses have three hearts."
+  ],
+  "use": "Simmer until tender, then grill or sear. Slice into salads."
+ }
+}
