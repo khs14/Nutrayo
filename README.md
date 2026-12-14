@@ -23,13 +23,13 @@ Pushing to `main` on GitHub builds and publishes the site to GitHub Pages throug
 |---|---|---|
 | Table | `index.html` | The periodic table of 28 nutrients. Select a tile for its foods, ranked by % Daily Value per serving. Search a food to see what it provides, or browse foods by type. |
 | Taste Lab | `taste-lab.html` | Two modes. **Swipe**: one food card at a time, right to like, left to hide, up for want to try; tap a card for its profile (what it brings to the table, how to use it, how much of each nutrient a serving gives). **Tier list** (`taste-lab.html#tiers`): drag foods into tiers S to F or Never tried, or select a food and pick a tier; liked foods are offered first; save or share the list as an image. S, A and B count as liked, D and F as hidden. |
-| My foods | `my-foods.html` | What your liked foods cover: food types you haven't liked anything from yet, nutrients covered and missing, and foods to fill each gap. |
+| My foods | `my-foods.html` | **Your foods** (a dropdown box, closed until you open it): every food you've liked (by tier), want to try, ranked meh or disliked, each with a dropdown to change it, an Add box and Undo. Below it, what your liked foods cover: food types you haven't liked anything from yet, nutrients covered and missing, and foods to fill each gap (foods you want to try first). |
 | Examples | `examples.html` | Ingredient combinations and the nutrients each one covers. |
 | Why we need it | `why.html` | What each nutrient does, what happens without enough, and where the data comes from. |
 | Photo credits | `credits.html` | Every food photo with its author, licence and a link to the original. Linked from the footer once there are photos. |
 | Contact | `contact.html` | Developer details and an email link for feedback, questions and collaborations. |
 
-Shared across pages: the diet and allergy bar (Vegetarian, Vegan, Lactose, Gluten and others), the **Saved** drawer listing liked, want-to-try and hidden foods with **Clear all** and **Undo**, and a footer with data sources.
+Shared across pages: the diet and allergy bar (Vegetarian, Vegan, Lactose, Gluten and others), the **Saved** drawer listing liked, want-to-try and hidden foods with **Clear all** and **Undo**, and a footer with data sources. What you think of a food is one value shared by every page (see `src/lib/taste.js`): change it on the table's food panel, in Taste Lab or in My foods and the others follow, with a small tier badge (S, A, Try…) next to the food's name in lists.
 
 ## Project files
 
@@ -60,7 +60,7 @@ src/
   components/
     markup.js               header, navigation, filter bar, footer and contact markup
     shell.js                mounts the header, filter bar and Saved drawer on each page
-    ui.js                   food rows, like and hide buttons, nutrient symbols
+    ui.js                   food rows, like and hide buttons, tier badges, the taste dropdown, nutrient symbols
     photo.js                food photos with credits, or a coloured stand-in when there is none
     profile.js              the scrollable food profile dialog used by Taste Lab
     tierimage.js            draws the tier list as a PNG for saving and sharing

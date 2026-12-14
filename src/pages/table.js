@@ -1,6 +1,6 @@
 import { store } from '../lib/store.js';
 import { mountShell } from '../components/shell.js';
-import { esc, symbolHTML, foodRow, reactionButtons } from '../components/ui.js';
+import { esc, symbolHTML, foodRow, reactionButtons, tasteSelect, keepFocus } from '../components/ui.js';
 import {
   groups, nutrients, nutrientById, foods, foodById, groupById, foodsFor, categories,
   pctDV, perServing, formatAmount, formatPct, measuredCount,
@@ -180,6 +180,8 @@ function foodPanel(f) {
       ${reactionButtons(f)}
       <button type="button" class="icon-btn" data-clear-sel aria-label="Close">×</button>
     </header>
+    <div class="p-taste"><span class="p-taste-label" aria-hidden="true">Your taste</span>${tasteSelect(f)}
+      <a href="./taste-lab.html#tiers">Tier list</a></div>
     ${reason ? `<p class="gap">${esc(reason)}. It still shows here because you searched for it.</p>` : ''}
     ${f.tip ? `<p class="note">${esc(f.tip)}</p>` : ''}
     <p class="serving">One serving: <strong>${esc(f.serving.label)}</strong></p>
@@ -243,11 +245,13 @@ function render() {
   grid.innerHTML = tableHTML();
   groupKey.innerHTML = keyHTML();
   grid.classList.toggle('food-mode', sel?.kind === 'f');
-  panel.innerHTML = !sel ? emptyPanel()
-    : sel.kind === 'n' ? nutrientPanel(nutrientById[sel.id])
-    : sel.kind === 'f' ? foodPanel(foodById[sel.id])
-    : categoryPanel(sel.id);
-  if (sel) panel.insertAdjacentHTML('afterbegin', '<button type="button" class="back-btn" data-back>Back to the table</button>');
+  keepFocus(panel, () => {
+    panel.innerHTML = !sel ? emptyPanel()
+      : sel.kind === 'n' ? nutrientPanel(nutrientById[sel.id])
+      : sel.kind === 'f' ? foodPanel(foodById[sel.id])
+      : categoryPanel(sel.id);
+    if (sel) panel.insertAdjacentHTML('afterbegin', '<button type="button" class="back-btn" data-back>Back to the table</button>');
+  });
   panel.dataset.state = sel ? 'open' : 'empty';
   if (document.activeElement !== search) search.value = sel?.kind === 'f' ? foodById[sel.id].name : '';
 }
