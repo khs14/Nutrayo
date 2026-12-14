@@ -2,3 +2,8 @@ node_modules
 dist
 .env
 .env.local
+
+# Photo script working files (re-created by scripts/photos/fetch_photos.py)
+scripts/photos/candidates.json
+scripts/photos/review.html
+__pycache__/

@@ -8,6 +8,7 @@ import { CONTACT, mailto } from '../config.js';
 
 export const PAGES = [
   { id: 'table', href: './index.html', label: 'Table' },
+  { id: 'lab', href: './taste-lab.html', label: 'Taste Lab', short: 'Lab' },
   { id: 'mine', href: './my-foods.html', label: 'My foods' },
   { id: 'examples', href: './examples.html', label: 'Examples' },
   { id: 'why', href: './why.html', label: 'Why we need it', short: 'Why' },
@@ -109,9 +110,10 @@ export function contactHTML() {
     </div>`;
 }
 
-export function footerHTML(page) {
+/** `photos`: whether any food has photos yet; the photo credits line shows only then. */
+export function footerHTML(page, { photos = false } = {}) {
   return `
-    <p>Nutrient values: <a href="https://fdc.nal.usda.gov/" rel="noopener">USDA FoodData Central</a>. Biotin, iodine and omega-3: <a href="https://ods.od.nih.gov/factsheets/list-all/" rel="noopener">NIH Office of Dietary Supplements</a>. Daily Values and serving sizes: <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" rel="noopener">FDA</a>.</p>
+    <p>Nutrient values: <a href="https://fdc.nal.usda.gov/" rel="noopener">USDA FoodData Central</a>. Biotin, iodine and omega-3: <a href="https://ods.od.nih.gov/factsheets/list-all/" rel="noopener">NIH Office of Dietary Supplements</a>. Daily Values and serving sizes: <a href="https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels" rel="noopener">FDA</a>.${photos ? ' Food photos: see <a href="./credits.html">photo credits</a>.' : ''}</p>
     <p>General information, not medical advice. Nutrient levels vary with variety, season and how food is stored and cooked.</p>
     ${page === 'contact' ? '' : '<p>Spotted a mistake or have an idea? <a href="./contact.html">Contact me</a>.</p>'}`;
 }

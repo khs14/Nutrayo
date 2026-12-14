@@ -1,8 +1,12 @@
 import { defineConfig } from 'vite';
 import { resolve, basename } from 'node:path';
+import { readFileSync } from 'node:fs';
 import { headerHTML, filtersHTML, contactHTML, footerHTML } from './src/components/markup.js';
 
-const PAGE_BY_FILE = { 'index.html': 'table', 'examples.html': 'examples', 'why.html': 'why', 'contact.html': 'contact', 'my-foods.html': 'mine' };
+// The footer links to photo credits only once some food has photos.
+const hasPhotos = () => Object.keys(JSON.parse(readFileSync(new URL('./src/data/images.json', import.meta.url), 'utf8'))).length > 0;
+
+const PAGE_BY_FILE = { 'index.html': 'table', 'examples.html': 'examples', 'why.html': 'why', 'contact.html': 'contact', 'my-foods.html': 'mine', 'taste-lab.html': 'lab', 'credits.html': 'credits' };
 
 // Writes the header and filter bar into each page's HTML, so they show
 // immediately instead of popping in after the JavaScript loads.
@@ -16,7 +20,7 @@ const prerenderShell = () => ({
         .replace('<!--header-->', headerHTML(page))
         .replace('<!--filters-->', filtersHTML())
         .replace('<!--contact-->', contactHTML())
-        .replace('<!--footer-->', footerHTML(page));
+        .replace('<!--footer-->', footerHTML(page, { photos: hasPhotos() }));
     },
   },
 });
@@ -34,6 +38,8 @@ export default defineConfig({
         why: resolve(import.meta.dirname, 'why.html'),
         contact: resolve(import.meta.dirname, 'contact.html'),
         mine: resolve(import.meta.dirname, 'my-foods.html'),
+        lab: resolve(import.meta.dirname, 'taste-lab.html'),
+        credits: resolve(import.meta.dirname, 'credits.html'),
       },
     },
   },
