@@ -1,7 +1,8 @@
 // Header, navigation, diet/allergy bar and the Saved drawer. Shared by every page.
 import { store } from '../lib/store.js';
 import { foodById } from '../lib/data.js';
-import { foodRow } from './ui.js';
+import { foodRow, keepFocus, announce } from './ui.js';
+import { tasteLabel } from '../lib/taste.js';
 import { headerHTML, filtersHTML, icons } from './markup.js';
 
 // Drawer-only state: which list is waiting for confirmation, and what can be undone.
@@ -75,7 +76,7 @@ export function mountShell(page) {
 
   const render = () => {
     header.innerHTML = headerHTML(page, store.liked.size);
-    if (dialog.open) dialog.innerHTML = savedHTML();
+    if (dialog.open) keepFocus(dialog, () => { dialog.innerHTML = savedHTML(); });
     if (!filters) return;
     // Keep the chip row's scroll position and keyboard focus across re-renders.
     const scroll = filters.querySelector('.chips')?.scrollLeft ?? 0;
@@ -95,6 +96,18 @@ export function mountShell(page) {
 
   filters?.addEventListener('change', (e) => {
     if (e.target.name === 'diet') store.setDiet(e.target.value);
+  });
+
+  // Taste dropdowns (tasteSelect) anywhere on the page. Before saving, a
+  // 'taste-change' event bubbles up from the dropdown, so a page can tell a
+  // change made in its own section (and offer Undo) from one made elsewhere.
+  document.addEventListener('change', (e) => {
+    const id = e.target.dataset?.taste;
+    if (!id || !foodById[id]) return;
+    const value = e.target.value || null;
+    e.target.dispatchEvent(new CustomEvent('taste-change', { bubbles: true, detail: { id, before: store.taste(id), value } }));
+    store.setTaste(id, value);
+    announce(`${foodById[id].name}: ${tasteLabel(value)}.`);
   });
 
   // One delegated handler for buttons that appear anywhere on the page.

@@ -619,6 +619,64 @@ button.food-name:hover, a.food-name:hover { text-decoration: underline; text-und
   .mf-covered ul { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 28px; }
 }
 
+/* ---------- My foods: your foods (editable) ---------- */
+.mf-mine { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 18px; }
+.mf-mine > summary {
+  cursor: pointer; list-style: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px;
+  padding: 12px 16px; min-height: var(--touch); border-radius: 12px;
+}
+.mf-mine > summary::-webkit-details-marker { display: none; }
+.mf-mine > summary::before { content: '▸'; color: var(--muted); transition: transform 150ms; align-self: center; }
+.mf-mine[open] > summary::before { transform: rotate(90deg); }
+.mf-mine > summary h2 { font-size: clamp(1.2rem, 1.05rem + 0.6vw, 1.4rem); }
+.mf-mine-count { color: var(--muted); font-size: 0.92rem; }
+.mf-mine-body { padding: 0 16px 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+.mf-mine .mf-lead { margin-top: 0; }
+.mf-mine-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 14px 32px; }
+.mf-mine-head .mf-lead a { font-weight: 700; color: var(--ink); }
+.mf-add { display: flex; flex-direction: column; gap: 4px; min-width: min(100%, 420px); }
+.mf-add label { font-size: 0.88rem; font-weight: 700; }
+.mf-add-row { display: flex; gap: 6px; }
+.mf-add input, .mf-add select, .taste-pick select {
+  font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; min-height: var(--touch);
+}
+.mf-add input { flex: 1; min-width: 0; padding: 4px 10px; }
+.mf-add select { padding: 4px 6px; }
+.mf-add .btn { min-height: var(--touch); padding-block: 0; }
+.mf-status { min-height: 1.5em; margin-top: 12px; color: var(--muted); }
+.mf-status strong { color: var(--ink); }
+.mf-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px 20px; margin-top: 10px; align-items: start; }
+.mf-group { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+.mf-group h3 { font-size: 1.05rem; display: inline; }
+.mf-group h3 .n { color: var(--muted); font-weight: 400; font-family: var(--font-body); }
+.mf-group-note { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
+.mf-group .empty-note { margin-top: 8px; font-size: 0.9rem; color: var(--muted); }
+.mf-disliked summary { cursor: pointer; min-height: var(--touch); display: flex; align-items: center; }
+.taste-list { list-style: none; margin: 8px 0 0; padding: 0; max-height: 420px; overflow-y: auto; overscroll-behavior: contain; }
+.taste-row { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--line); }
+.taste-row:first-child { border-top: 0; }
+.taste-row.is-out .food-name { color: var(--muted); }
+.taste-pick select { padding: 2px 4px; max-width: 46vw; font-size: 0.88rem; }
+.food-title { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; }
+
+/* Tier badges next to a food's name */
+.tb {
+  --tb: var(--line); display: inline-grid; place-items: center; min-width: 22px; height: 20px; padding: 0 5px; border-radius: 5px;
+  background: var(--tb); color: #17241c; font-family: var(--font-display); font-weight: 800; font-size: 0.75rem; line-height: 1;
+}
+.tb-S { --tb: #f4a3a3; } .tb-A { --tb: #f7c08f; } .tb-B { --tb: #f5dc8a; }
+.tb-C { --tb: #cfe39a; } .tb-D { --tb: #a9d8d0; } .tb-F { --tb: #b8c3ea; }
+.tb-try { --tb: color-mix(in oklab, var(--macro) 30%, var(--surface)); color: var(--ink); font-family: var(--font-body); font-weight: 700; }
+
+/* Table page: "Your taste" in the food panel */
+.p-taste { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; font-size: 0.92rem; }
+.p-taste-label { font-weight: 700; }
+.p-taste a { color: var(--muted); }
+@media (max-width: 700px) {
+  .mf-add { min-width: 100%; }
+  .taste-list { max-height: none; }
+}
+
 /* ---------- Saved drawer: Clear all ---------- */
 .list-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin: 22px 0 6px; }
 .list-head h3 { margin: 0; }

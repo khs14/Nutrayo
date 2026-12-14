@@ -35,6 +35,15 @@ export const isDisliked = (v) => DISLIKED.has(v);
 export const isNeverTried = (v) => NEVER_TRIED.has(v);
 export const isRanked = (v) => !!tierById[v];
 
+/** Which My foods group a value belongs to: 'liked', 'try', 'meh', 'disliked' or null. */
+export function tasteGroup(v) {
+  if (isLiked(v)) return 'liked';
+  if (isNeverTried(v)) return 'try';
+  if (v === 'C') return 'meh';
+  if (isDisliked(v)) return 'disliked';
+  return null;
+}
+
 /** Short words for a taste value, for labels and screen readers. */
 export function tasteLabel(v) {
   if (tierById[v]) return `${v} tier, ${tierById[v].label.toLowerCase()}`;
