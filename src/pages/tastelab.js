@@ -62,17 +62,19 @@ function cardHTML(f, top) {
         <span class="stamp stamp-like" aria-hidden="true">Like</span>
         <span class="stamp stamp-nope" aria-hidden="true">Nope</span>
         <span class="stamp stamp-try" aria-hidden="true">Try</span>
+      </div>
+      <div class="card-text">
         <div class="card-hero">
           <h2>${esc(f.name)}</h2>
           <p class="card-meta">${esc(categories[f.category])}, ${esc(f.form.toLowerCase())}${f.allergens.length ? ` · contains ${f.allergens.map(allergenWord).join(', ')}` : ''}</p>
           ${p.bio ? `<p class="card-bio">${esc(p.bio)}</p>` : ''}
         </div>
-      </div>
-      <div class="card-body">
+        <div class="card-body">
         <p class="card-hl-head">${PROMPTS.bring}</p>
         ${p.bring ? `<p class="card-bring">${esc(p.bring)}</p>` : ''}
         ${ids.length ? `<ul class="card-hl n-chips">${chipsHTML(f, ids, { link: false })}</ul>` : ''}
         <p class="card-tap">Tap for the full profile${slides > 1 ? ', or the photo edges for more photos' : ''}</p>
+        </div>
       </div>
     </article>`;
 }
@@ -153,19 +155,22 @@ function render() {
 
 /** On wide screens, size the card photo so the card and its buttons fit on screen. */
 const WIDE = matchMedia('(min-width: 900px)');
-const BODY_ROOM = 180; // px: label, up to 3 lines of text and 2 rows of nutrient chips
+const TEXT_MIN = 330; // px: narrowest the text column beside the photo may get
+
+/* On wide screens the card lies on its side: a square photo on the left, the
+   name and details beside it, so nothing covers the photo. The photo is as big
+   as the screen height allows (220 to 400 px), keeping the buttons on screen. */
 function fitCard() {
   const card = topCard();
   root.classList.remove('is-fit');
   if (!card || !WIDE.matches) return;
-  const photo = card.querySelector('.card-photo');
   const actions = root.querySelector('.swipe-actions');
-  const top = card.getBoundingClientRect().top + window.scrollY;
-  // Reserve the same room for the text on every card (it's capped at 3 lines),
-  // so the photo keeps one size from card to card instead of jumping.
-  const body = Math.max(BODY_ROOM, card.offsetHeight - photo.offsetHeight);
-  const below = actions.offsetHeight + parseFloat(getComputedStyle(actions).marginTop) + 10;
-  const h = Math.round(Math.max(120, Math.min(340, innerHeight - top - body - below)));
+  const swipe = root.querySelector('.swipe');
+  const top = card.getBoundingClientRect().top;
+  const below = actions.offsetHeight + parseFloat(getComputedStyle(actions).marginTop) + 12;
+  const roomY = innerHeight - top - below;
+  const roomX = swipe.clientWidth - TEXT_MIN;
+  const h = Math.round(Math.max(220, Math.min(400, roomY, roomX)));
   root.style.setProperty('--photo-h', `${h}px`);
   root.classList.add('is-fit');
 }
