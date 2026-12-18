@@ -21,12 +21,12 @@ Pushing to `main` on GitHub builds and publishes the site to GitHub Pages throug
 
 | Page | File | What it shows |
 |---|---|---|
-| Table | `index.html` | The periodic table of 28 nutrients. Select a tile for its foods, ranked by % Daily Value per serving. Search a food to see what it provides, or browse foods by type. |
-| Taste Lab | `taste-lab.html` | Two modes. **Swipe**: one food card at a time, right to like, left to hide, up for want to try; tap a card for its profile (what it brings to the table, how to use it, how much of each nutrient a serving gives). **Tier list** (`taste-lab.html#tiers`): drag foods into tiers S to F or Never tried, or select a food and pick a tier; liked foods are offered first; save or share the list as an image. S, A and B count as liked, D and F as hidden. |
+| Table | `index.html` | The periodic table of 28 nutrients. Select a tile for its foods, ranked by % Daily Value per serving. Search a food to see what it provides, or browse foods by type. A food's panel has a **Photos** section, closed until opened, with arrows to flip through its photos. |
+| Taste Lab | `taste-lab.html` | Two modes. **Swipe**: one food card at a time (on wide screens the card lies on its side, photo left and details right, so nothing covers the photo), right to like, left to hide, up for want to try; tap a card for its profile (what it brings to the table, how to use it, how much of each nutrient a serving gives). **Tier list** (`taste-lab.html#tiers`): drag foods into tiers S to F or Never tried, or select a food and pick a tier; liked foods are offered first; save or share the list as an image. S, A and B count as liked, D and F as hidden. |
 | My foods | `my-foods.html` | **Your foods** (a dropdown box, closed until you open it): every food you've liked (by tier), want to try, ranked meh or disliked, each with a dropdown to change it, an Add box and Undo. Below it, what your liked foods cover: food types you haven't liked anything from yet, nutrients covered and missing, and foods to fill each gap (foods you want to try first). |
 | Examples | `examples.html` | Ingredient combinations and the nutrients each one covers. |
 | Why we need it | `why.html` | What each nutrient does, what happens without enough, and where the data comes from. |
-| Photo credits | `credits.html` | Every food photo with its author, licence and a link to the original. Linked from the footer once there are photos. |
+| Photo credits | `credits.html` | Every food photo and the licence it's used under. Linked from the footer once there are photos. |
 | Contact | `contact.html` | Developer details and an email link for feedback, questions and collaborations. |
 
 Shared across pages: the diet and allergy bar (Vegetarian, Vegan, Lactose, Gluten and others), the **Saved** drawer listing liked, want-to-try and hidden foods with **Clear all** and **Undo**, and a footer with data sources. What you think of a food is one value shared by every page (see `src/lib/taste.js`): change it on the table's food panel, in Taste Lab or in My foods and the others follow, with a small tier badge (S, A, Try…) next to the food's name in lists.
@@ -75,6 +75,8 @@ scripts/
   foundation_map.json       which Nutrayo foods match which Foundation foods (created by the updater)
   foundation_cache.json     the Foundation values last fetched (created by the updater)
   check_profiles.py         checks profiles.json covers every food and only claims nutrients the food is rich in
+  photos/add_photos.mjs     lists new photos in images.json with a Canva Pro credit (npm run add-photos)
+  photos/check_photos.mjs   checks the photos and images.json before you push (npm run check-photos)
   photos/fetch_photos.py    finds free-licensed food photos on Wikimedia Commons and saves them (see Photos below)
   photos/overrides.json     hand corrections: a better search, photos to use first, photos never to use
 
@@ -120,7 +122,15 @@ Allergen tags used in `foodlist.py`: `lactose`, `dairy`, `gluten`, `egg`, `peanu
 
 ## Photos
 
-Not in use yet: every food shows a coloured card for now. The script below is kept for later.
+Photos are being added by hand. For each food, save up to 3 square 512 × 512 WebP files in `public/img/foods/`, named with the food's id: `kale-1.webp`, `kale-2.webp`, `kale-3.webp` (ids are in `src/data/foods.json`; use lower case, since the live site cares about it even though Windows doesn't). Then run `npm run add-photos`: it lists every new file in `src/data/images.json` with a Canva Pro credit (edit an entry by hand for a photo from somewhere else; the script leaves edited entries alone). Photo 1 is the main one; photos 2 and 3 show when you tap through a card and further down the profile. Before pushing, run:
+
+```
+npm run check-photos
+```
+
+It reports files that are missing or misnamed, photos not listed in `images.json` (the site won't show them), sizes other than 512 × 512, and credits not filled in.
+
+The script below, which fetched photos from Wikimedia Commons automatically, is kept for later.
 
 Food photos come from [Wikimedia Commons](https://commons.wikimedia.org/) under public domain, CC0, CC BY or CC BY-SA licences, public domain and CC0 first. `scripts/photos/fetch_photos.py` finds them, crops each to a 512 × 512 WebP in `public/img/foods/`, and records the author, licence and source in `src/data/images.json`. The cards, profiles and the Photo credits page read the credits from there. A food without a photo shows a coloured card instead.
 

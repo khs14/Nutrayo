@@ -39,14 +39,21 @@ export function photoHTML(food, { n = 0, cls = '', eager = false } = {}) {
 /** How many slides a food's gallery has (the stand-in counts as one). */
 export const slideCount = (food) => Math.max(1, photosOf(food).length);
 
-/** Credit for one photo, e.g. "Jane Doe, CC BY-SA 4.0, Wikimedia Commons". */
+/** Credit for one photo, e.g. "Jane Doe, CC BY-SA 4.0, Wikimedia Commons".
+ * Parts without a link are plain text, and empty parts are left out. */
 export function creditHTML(p) {
-  return `${esc(p.author)}, <a href="${esc(p.licenseUrl || p.source)}" target="_blank" rel="noopener">${esc(p.license)}</a>, <a href="${esc(p.source)}" target="_blank" rel="noopener">${esc(p.site || 'Wikimedia Commons')}</a>`;
+  const link = (text, url) => (url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(text)}</a>` : esc(text));
+  return [
+    p.author && esc(p.author),
+    p.license && link(p.license, p.licenseUrl || p.source),
+    link(p.site || (p.source ? 'Wikimedia Commons' : ''), p.source),
+  ].filter(Boolean).join(', ');
 }
 
 /** "Photos: ..." line for every photo of a food, or '' if it has none. */
 export function creditsHTML(food) {
   const ps = photosOf(food);
   if (!ps.length) return '';
-  return `<p class="credit">${ps.length === 1 ? 'Photo' : 'Photos'}: ${ps.map(creditHTML).join('; ')}. <a href="./credits.html">All photo credits</a></p>`;
+  const credits = [...new Set(ps.map(creditHTML))]; // the same credit once
+  return `<p class="credit">${ps.length === 1 ? 'Photo' : 'Photos'}: ${credits.join('; ')}. <a href="./credits.html">All photo credits</a></p>`;
 }

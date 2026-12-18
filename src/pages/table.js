@@ -7,6 +7,7 @@ import {
 } from '../lib/data.js';
 import { isAllowed, excludedReason, allergenWord } from '../lib/filters.js';
 import { mailto } from '../config.js';
+import { photosOf, photoHTML, creditsHTML } from '../components/photo.js';
 
 const grid = document.getElementById('ptable');
 const panel = document.getElementById('panel');
@@ -20,7 +21,8 @@ let showExcluded = false;
 let showAll = false;
 // Which nutrient-panel dropdowns are open. Kept across re-renders and when
 // switching nutrients, so liking a food or picking another tile doesn't close them.
-const openDrops = { about: false, foods: true };
+const openDrops = { about: false, foods: true, photos: false }; // photos: closed until opened
+const gallery = { id: null, n: 0 }; // which photo the food panel shows
 
 function parseHash() {
   const m = location.hash.match(/^#([nfc])=([\w-]+)$/);
@@ -182,6 +184,7 @@ function foodPanel(f) {
     </header>
     <div class="p-taste"><span class="p-taste-label" aria-hidden="true">Your taste</span>${tasteSelect(f)}
       <a href="./taste-lab.html#tiers">Tier list</a></div>
+    ${photosDrop(f)}
     ${reason ? `<p class="gap">${esc(reason)}. It still shows here because you searched for it.</p>` : ''}
     ${f.tip ? `<p class="note">${esc(f.tip)}</p>` : ''}
     <p class="serving">One serving: <strong>${esc(f.serving.label)}</strong></p>
@@ -198,6 +201,37 @@ function foodPanel(f) {
       </div>
     </details>
     ${sourceNote(f)}`;
+}
+
+/** Foldable "Photos" section, with arrows when there is more than one. */
+function photosDrop(f) {
+  const count = photosOf(f).length;
+  if (!count) return '';
+  if (gallery.id !== f.id) Object.assign(gallery, { id: f.id, n: 0 });
+  const arrow = (step, label, path) => `<button type="button" class="gal-btn gal-${step > 0 ? 'next' : 'prev'}" data-photo-step="${step}" aria-label="${label}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg></button>`;
+  return `
+    <details class="p-drop p-photos" data-drop="photos"${openDrops.photos ? ' open' : ''}>
+      <summary>Photos <span class="p-drop-n">${count}</span></summary>
+      <div class="p-drop-body">
+        <div class="gallery" role="group" aria-roledescription="carousel" aria-label="Photos of ${esc(f.name)}">
+          <figure class="gal-photo">${photoHTML(f, { n: gallery.n })}</figure>
+          ${count > 1 ? `${arrow(-1, 'Previous photo', 'M15 5l-7 7 7 7')}${arrow(1, 'Next photo', 'M9 5l7 7-7 7')}
+          <p class="gal-count" aria-live="polite">${gallery.n + 1} of ${count}</p>` : ''}
+        </div>
+        ${creditsHTML(f)}
+      </div>
+    </details>`;
+}
+
+/** Show the next or previous photo, in place, so focus stays on the arrow. */
+function stepPhoto(step) {
+  const f = foodById[gallery.id];
+  const count = photosOf(f).length;
+  gallery.n = (gallery.n + step + count) % count;
+  const box = panel.querySelector('.gallery');
+  box.querySelector('.gal-photo').innerHTML = photoHTML(f, { n: gallery.n, eager: true });
+  box.querySelector('.gal-count').textContent = `${gallery.n + 1} of ${count}`;
 }
 
 const SRC = {
@@ -286,7 +320,8 @@ const revealPanel = () => { if (narrow()) panel.scrollIntoView({ behavior: 'smoo
 document.addEventListener('click', (e) => {
   const t = e.target.closest('button');
   if (!t) return;
-  if (t.dataset.n) {
+  if (t.dataset.photoStep) stepPhoto(Number(t.dataset.photoStep));
+  else if (t.dataset.n) {
     const same = sel?.kind === 'n' && sel.id === t.dataset.n;
     select(same ? null : { kind: 'n', id: t.dataset.n });
     if (!same && t.classList.contains('tile')) revealPanel();
@@ -302,6 +337,11 @@ panel.addEventListener('toggle', (e) => {
   const key = e.target.dataset?.drop;
   if (key) openDrops[key] = e.target.open;
 }, true);
+// Left and right arrow keys flip photos while focus is in the gallery.
+panel.addEventListener('keydown', (e) => {
+  if (!e.target.closest('.gallery') || !panel.querySelector('.gal-count')) return;
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); stepPhoto(e.key === 'ArrowRight' ? 1 : -1); }
+});
 window.addEventListener('hashchange', () => { sel = parseHash(); render(); });
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && sel && !document.querySelector('dialog[open]')) select(null);

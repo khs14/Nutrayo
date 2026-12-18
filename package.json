@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check-photos": "node scripts/photos/check_photos.mjs",
+    "add-photos": "node scripts/photos/add_photos.mjs"
   },
   "devDependencies": {
     "vite": "^7.3.7"
