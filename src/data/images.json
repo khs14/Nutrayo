@@ -1,4 +1,33 @@
 {
+  "acerola-cherry": [
+    {
+      "file": "acerola-cherry-1.webp",
+      "title": "Acerola cherry, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "acerola-cherry-2.webp",
+      "title": "Acerola cherry, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "acerola-cherry-3.webp",
+      "title": "Acerola cherry, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "acorn-squash": [
     {
       "file": "acorn-squash-1.webp",
@@ -86,6 +115,35 @@
       "site": ""
     }
   ],
+  "apricot": [
+    {
+      "file": "apricot-1.webp",
+      "title": "Apricot, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "apricot-2.webp",
+      "title": "Apricot, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "apricot-3.webp",
+      "title": "Apricot, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "artichoke": [
     {
       "file": "artichoke-1.webp",
@@ -144,6 +202,35 @@
       "site": ""
     }
   ],
+  "asian-pear": [
+    {
+      "file": "asian-pear-1.webp",
+      "title": "Asian pear, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "asian-pear-2.webp",
+      "title": "Asian pear, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "asian-pear-3.webp",
+      "title": "Asian pear, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "asparagus": [
     {
       "file": "asparagus-1.webp",
@@ -173,6 +260,35 @@
       "site": ""
     }
   ],
+  "avocado": [
+    {
+      "file": "avocado-1.webp",
+      "title": "Avocado, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "avocado-2.webp",
+      "title": "Avocado, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "avocado-3.webp",
+      "title": "Avocado, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "bamboo-shoots": [
     {
       "file": "bamboo-shoots-1.webp",
@@ -195,6 +311,35 @@
     {
       "file": "bamboo-shoots-3.webp",
       "title": "Bamboo shoots, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "banana": [
+    {
+      "file": "banana-1.webp",
+      "title": "Banana, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "banana-2.webp",
+      "title": "Banana, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "banana-3.webp",
+      "title": "Banana, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -311,6 +456,122 @@
     {
       "file": "belgian-endive-3.webp",
       "title": "Belgian endive, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "black-olives": [
+    {
+      "file": "black-olives-1.webp",
+      "title": "Black olives, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "black-olives-2.webp",
+      "title": "Black olives, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "black-olives-3.webp",
+      "title": "Black olives, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "blackberries": [
+    {
+      "file": "blackberries-1.webp",
+      "title": "Blackberries, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blackberries-2.webp",
+      "title": "Blackberries, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blackberries-3.webp",
+      "title": "Blackberries, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "blackcurrants": [
+    {
+      "file": "blackcurrants-1.webp",
+      "title": "Blackcurrants, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blackcurrants-2.webp",
+      "title": "Blackcurrants, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blackcurrants-3.webp",
+      "title": "Blackcurrants, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "blueberries": [
+    {
+      "file": "blueberries-1.webp",
+      "title": "Blueberries, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blueberries-2.webp",
+      "title": "Blueberries, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "blueberries-3.webp",
+      "title": "Blueberries, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -521,6 +782,35 @@
       "site": ""
     }
   ],
+  "cantaloupe": [
+    {
+      "file": "cantaloupe-1.webp",
+      "title": "Cantaloupe, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "cantaloupe-2.webp",
+      "title": "Cantaloupe, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "cantaloupe-3.webp",
+      "title": "Cantaloupe, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "carrot": [
     {
       "file": "carrot-1.webp",
@@ -630,6 +920,35 @@
     {
       "file": "celery-3.webp",
       "title": "Celery, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "chanterelle-mushrooms": [
+    {
+      "file": "chanterelle-mushrooms-1.webp",
+      "title": "Chanterelle mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "chanterelle-mushrooms-2.webp",
+      "title": "Chanterelle mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "chanterelle-mushrooms-3.webp",
+      "title": "Chanterelle mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -775,6 +1094,35 @@
     {
       "file": "collard-greens-3.webp",
       "title": "Collard greens, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "cremini-mushrooms": [
+    {
+      "file": "cremini-mushrooms-1.webp",
+      "title": "Cremini mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "cremini-mushrooms-2.webp",
+      "title": "Cremini mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "cremini-mushrooms-3.webp",
+      "title": "Cremini mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -949,6 +1297,35 @@
     {
       "file": "eggplant-3.webp",
       "title": "Eggplant, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "enoki-mushrooms": [
+    {
+      "file": "enoki-mushrooms-1.webp",
+      "title": "Enoki mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "enoki-mushrooms-2.webp",
+      "title": "Enoki mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "enoki-mushrooms-3.webp",
+      "title": "Enoki mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -1420,6 +1797,35 @@
       "site": ""
     }
   ],
+  "kelp": [
+    {
+      "file": "kelp-1.webp",
+      "title": "Kelp, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "kelp-2.webp",
+      "title": "Kelp, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "kelp-3.webp",
+      "title": "Kelp, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "kohlrabi": [
     {
       "file": "kohlrabi-1.webp",
@@ -1442,6 +1848,35 @@
     {
       "file": "kohlrabi-3.webp",
       "title": "Kohlrabi, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "laver-nori": [
+    {
+      "file": "laver-nori-1.webp",
+      "title": "Laver (nori), photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "laver-nori-2.webp",
+      "title": "Laver (nori), photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "laver-nori-3.webp",
+      "title": "Laver (nori), photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -1558,6 +1993,64 @@
     {
       "file": "lotus-root-3.webp",
       "title": "Lotus root, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "maitake-mushrooms": [
+    {
+      "file": "maitake-mushrooms-1.webp",
+      "title": "Maitake mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "maitake-mushrooms-2.webp",
+      "title": "Maitake mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "maitake-mushrooms-3.webp",
+      "title": "Maitake mushrooms, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "morel-mushrooms": [
+    {
+      "file": "morel-mushrooms-1.webp",
+      "title": "Morel mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "morel-mushrooms-2.webp",
+      "title": "Morel mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "morel-mushrooms-3.webp",
+      "title": "Morel mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -1768,6 +2261,35 @@
       "site": ""
     }
   ],
+  "oyster-mushrooms": [
+    {
+      "file": "oyster-mushrooms-1.webp",
+      "title": "Oyster mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "oyster-mushrooms-2.webp",
+      "title": "Oyster mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "oyster-mushrooms-3.webp",
+      "title": "Oyster mushrooms, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "parsley": [
     {
       "file": "parsley-1.webp",
@@ -1819,6 +2341,64 @@
     {
       "file": "parsnip-3.webp",
       "title": "Parsnip, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "peppermint": [
+    {
+      "file": "peppermint-1.webp",
+      "title": "Peppermint, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "peppermint-2.webp",
+      "title": "Peppermint, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "peppermint-3.webp",
+      "title": "Peppermint, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "portabella-mushrooms": [
+    {
+      "file": "portabella-mushrooms-1.webp",
+      "title": "Portabella mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "portabella-mushrooms-2.webp",
+      "title": "Portabella mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "portabella-mushrooms-3.webp",
+      "title": "Portabella mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -2058,6 +2638,35 @@
       "site": ""
     }
   ],
+  "rosemary": [
+    {
+      "file": "rosemary-1.webp",
+      "title": "Rosemary, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "rosemary-2.webp",
+      "title": "Rosemary, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "rosemary-3.webp",
+      "title": "Rosemary, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "rutabaga": [
     {
       "file": "rutabaga-1.webp",
@@ -2109,6 +2718,64 @@
     {
       "file": "savoy-cabbage-3.webp",
       "title": "Savoy cabbage, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "shallots": [
+    {
+      "file": "shallots-1.webp",
+      "title": "Shallots, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "shallots-2.webp",
+      "title": "Shallots, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "shallots-3.webp",
+      "title": "Shallots, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "shiitake-mushrooms": [
+    {
+      "file": "shiitake-mushrooms-1.webp",
+      "title": "Shiitake mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "shiitake-mushrooms-2.webp",
+      "title": "Shiitake mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "shiitake-mushrooms-3.webp",
+      "title": "Shiitake mushrooms, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -2203,6 +2870,35 @@
       "site": ""
     }
   ],
+  "spearmint": [
+    {
+      "file": "spearmint-1.webp",
+      "title": "Spearmint, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "spearmint-2.webp",
+      "title": "Spearmint, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "spearmint-3.webp",
+      "title": "Spearmint, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "spinach": [
     {
       "file": "spinach-1.webp",
@@ -2225,6 +2921,35 @@
     {
       "file": "spinach-3.webp",
       "title": "Spinach, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "spirulina": [
+    {
+      "file": "spirulina-1.webp",
+      "title": "Spirulina, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "spirulina-2.webp",
+      "title": "Spirulina, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "spirulina-3.webp",
+      "title": "Spirulina, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
@@ -2348,6 +3073,35 @@
       "site": ""
     }
   ],
+  "thyme": [
+    {
+      "file": "thyme-1.webp",
+      "title": "Thyme, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "thyme-2.webp",
+      "title": "Thyme, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "thyme-3.webp",
+      "title": "Thyme, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "tomatillo": [
     {
       "file": "tomatillo-1.webp",
@@ -2464,6 +3218,64 @@
       "site": ""
     }
   ],
+  "wakame": [
+    {
+      "file": "wakame-1.webp",
+      "title": "Wakame, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "wakame-2.webp",
+      "title": "Wakame, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "wakame-3.webp",
+      "title": "Wakame, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "wasabi-root": [
+    {
+      "file": "wasabi-root-1.webp",
+      "title": "Wasabi root, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "wasabi-root-2.webp",
+      "title": "Wasabi root, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "wasabi-root-3.webp",
+      "title": "Wasabi root, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "water-chestnuts": [
     {
       "file": "water-chestnuts-1.webp",
@@ -2486,6 +3298,64 @@
     {
       "file": "water-chestnuts-3.webp",
       "title": "Water chestnuts, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "white-button-mushrooms": [
+    {
+      "file": "white-button-mushrooms-1.webp",
+      "title": "White button mushrooms, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "white-button-mushrooms-2.webp",
+      "title": "White button mushrooms, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "white-button-mushrooms-3.webp",
+      "title": "White button mushrooms, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
+  "white-mushrooms-uv-exposed": [
+    {
+      "file": "white-mushrooms-uv-exposed-1.webp",
+      "title": "White mushrooms, UV-exposed, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "white-mushrooms-uv-exposed-2.webp",
+      "title": "White mushrooms, UV-exposed, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "white-mushrooms-uv-exposed-3.webp",
+      "title": "White mushrooms, UV-exposed, photo 3",
       "author": "Made with Canva Pro",
       "license": "Canva Content License",
       "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
