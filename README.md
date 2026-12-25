@@ -120,6 +120,10 @@ python3 scripts/build_foods.py --review
 
 Allergen tags used in `foodlist.py`: `lactose`, `dairy`, `gluten`, `egg`, `peanut`, `treenut`, `soy`, `fish`, `shellfish`, `sesame`. Diets are worked out from each food's category.
 
+## Analytics
+
+Visits are counted with [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/), which uses no cookies. The build (`vite.config.js`) adds Cloudflare's script to every page; `npm run dev` leaves it out, so local testing isn't counted. The site token is `CF_ANALYTICS_TOKEN` in `src/config.js`; set it to `''` to turn analytics off.
+
 ## Photos
 
 Photos are being added by hand. For each food, save up to 3 square 512 × 512 WebP files in `public/img/foods/`, named with the food's id: `kale-1.webp`, `kale-2.webp`, `kale-3.webp` (ids are in `src/data/foods.json`; use lower case, since the live site cares about it even though Windows doesn't). Then run `npm run add-photos`: it lists every new file in `src/data/images.json` with a Canva Pro credit (edit an entry by hand for a photo from somewhere else; the script leaves edited entries alone). Photo 1 is the main one; photos 2 and 3 show when you tap through a card and further down the profile. Before pushing, run:

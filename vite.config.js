@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import { resolve, basename } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { headerHTML, filtersHTML, contactHTML, footerHTML } from './src/components/markup.js';
+import { CF_ANALYTICS_TOKEN } from './src/config.js';
 
 // The footer links to photo credits only once some food has photos.
 const hasPhotos = () => Object.keys(JSON.parse(readFileSync(new URL('./src/data/images.json', import.meta.url), 'utf8'))).length > 0;
@@ -25,11 +26,26 @@ const prerenderShell = () => ({
   },
 });
 
+// Cloudflare Web Analytics (no cookies): adds the beacon before </body> on
+// every page of the built site. Not in dev, so local testing isn't counted.
+const analytics = () => ({
+  name: 'cloudflare-analytics',
+  apply: 'build',
+  transformIndexHtml() {
+    if (!CF_ANALYTICS_TOKEN) return [];
+    return [{
+      tag: 'script',
+      attrs: { defer: true, src: 'https://static.cloudflareinsights.com/beacon.min.js', 'data-cf-beacon': JSON.stringify({ token: CF_ANALYTICS_TOKEN }) },
+      injectTo: 'body',
+    }];
+  },
+});
+
 export default defineConfig({
   // Relative paths so the build works on GitHub Pages (/repo-name/),
   // Cloudflare Pages, Netlify or any static host without changes.
   base: './',
-  plugins: [prerenderShell()],
+  plugins: [prerenderShell(), analytics()],
   build: {
     rollupOptions: {
       input: {
