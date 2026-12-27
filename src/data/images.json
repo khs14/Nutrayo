@@ -144,6 +144,35 @@
       "site": ""
     }
   ],
+  "apple": [
+    {
+      "file": "apple-1.webp",
+      "title": "Apple, photo 1",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "apple-2.webp",
+      "title": "Apple, photo 2",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    },
+    {
+      "file": "apple-3.webp",
+      "title": "Apple, photo 3",
+      "author": "Made with Canva Pro",
+      "license": "Canva Content License",
+      "licenseUrl": "https://www.canva.com/policies/content-license-agreement/",
+      "source": "",
+      "site": ""
+    }
+  ],
   "apricot": [
     {
       "file": "apricot-1.webp",
