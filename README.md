@@ -1,6 +1,6 @@
 # Nutrayo
 
-Nutrayo is a periodic table of nutrients. Each tile is a nutrient; select one to see which raw foods are rich in it, or search a food to light up every nutrient it provides. Diet and allergy filters apply across the whole site, and you can like or hide any food.
+Nutrayo is a periodic table of nutrients. Each tile is a nutrient; select one to see which foods are rich in it, or search a food to light up every nutrient it provides. Diet and allergy filters apply across the whole site, and you can like or hide any food.
 
 It is a static website built with [Vite](https://vite.dev) and plain JavaScript. There is no server or database: food data ships as JSON, and your likes, hidden foods and filters are saved in your browser.
 

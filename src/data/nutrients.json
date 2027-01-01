@@ -131,7 +131,7 @@
   {
    "id": "vitK",
    "n": 8,
-   "symbol": "K",
+   "symbol": "K1",
    "name": "Vitamin K",
    "group": "fat",
    "col": 9,
@@ -141,7 +141,7 @@
    "source": "usda",
    "role": "Makes blood clot when you're cut and helps build bone.",
    "short": "Bruising easily and bleeding that is slow to stop.",
-   "note": "People on blood thinners such as warfarin should keep vitamin K intake steady; ask your doctor."
+   "note": "Figures are for vitamin K1 (phylloquinone), found in leafy greens and plant oils. Vitamin K2, from cheese, eggs and fermented foods, isn't counted here. People on blood thinners such as warfarin should keep vitamin K intake steady; ask your doctor."
   },
   {
    "id": "b1",
